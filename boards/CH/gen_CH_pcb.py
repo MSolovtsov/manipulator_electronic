@@ -3,7 +3,7 @@
 
 Создаёт boards/CH/CH.kicad_pcb (формат KiCad 9, читается KiCad 10) и footprint'ы в lib/footprints/manipulator.pretty.
 Общая часть (класс FP, библиотека посадочных мест, трассировщик, зоны, сборка) — scripts/pcb_common.py.
-Схема — boards/CH/CH.kicad_sch (scripts/gen_CH_sch.py).
+Схема — boards/CH/CH.kicad_sch (boards/CH/gen_CH_sch.py).
 
 Исходные данные посадочных мест:
   K5 — HF49FD/005-1H11: по чертежу Hongfa (datasheet HF49FD, стр. 2): корпус 20 × 5 × 12,5, выводы 0 / 5,08 (контакты,
@@ -19,7 +19,7 @@
        (COM к R1…R3 и X4, контакты NC/NO — к X1, X2);
   U1, U2 — 6N137 в DIP-8 (ряды 7,62, шаг 2,54) — стандартный корпус;
   U3 — КР293КП2Б в DIP-6, X1 — IDC BH-12, X2/X3 — JST XH, X4/X5 — клеммники DG301-5.0 — места уже
-       в библиотеке (см. docs/PS-footprints.md).
+       в библиотеке (см. boards/PS/README.md).
 
 Правила (Резонит, 2 слоя, FR-4 1,6, фольга 18 мкм): зазор 0,5, сигнальные 0,8, +5 — 1,0, силовые 2,0,
 переходы 1,2/0,6. Гальваническая развязка: остров (логика MC и панели ЛР) — слева, силовая сторона — справа,
@@ -47,12 +47,12 @@
   после исправления ещё не оптимизирована: 24 дорожки с числом поворотов > 3, SCL_LR — 5 переходов. Чертежей корпуса, реле NRP-02
   и модулей нет — всё «сверить».
 
-Запуск: python3 scripts/gen_CH_pcb.py; затем scripts/check_pcb.py CH и scripts/check_sch_pcb.py CH
+Запуск: python3 boards/CH/gen_CH_pcb.py; затем scripts/check_pcb.py CH и scripts/check_sch_pcb.py CH
 """
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))  # общие модули electronics/scripts
 import doc_titles as dt                 # noqa: E402  наименования и обозначения
 import pcb_common as pc                    # noqa: E402
 from pcb_common import *                   # noqa: E402,F401,F403

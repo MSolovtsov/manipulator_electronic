@@ -22,12 +22,12 @@
   U1 (CJMCU-9548) с подтяжками R1…R3 — справа вверху; X10 (LR) — правый край;
   U2 (оптореле) с R4…R6, C1, R7, FU1 — левая колонка; R8/R9 (делитель RX схвата, E-073) — между X1 и гнёздами; X6…X9 (CH1…CH4) — нижний край в ряд, шаг 25,4.
 
-Запуск: python3 scripts/gen_MC_pcb.py; затем scripts/check_pcb.py MC и scripts/check_sch_pcb.py MC
+Запуск: python3 boards/MC/gen_MC_pcb.py; затем scripts/check_pcb.py MC и scripts/check_sch_pcb.py MC
 """
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))  # общие модули electronics/scripts
 import doc_titles as dt                 # noqa: E402  наименования и обозначения
 import pcb_common as pc                    # noqa: E402
 from pcb_common import *                   # noqa: E402,F401,F403

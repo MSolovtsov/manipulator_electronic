@@ -1,6 +1,6 @@
 # Плата PS — посадочные места и правила трассировки
 
-Плата собирается генератором `scripts/gen_PS_pcb.py` (файл `boards/PS/PS.kicad_pcb`,
+Плата собирается генератором `boards/PS/gen_PS_pcb.py` (файл `boards/PS/PS.kicad_pcb`,
 библиотека `lib/footprints/manipulator.pretty`), проверяется `scripts/check_pcb.py`.
 Здесь — откуда взяты размеры и что нужно проверить руками до заказа.
 

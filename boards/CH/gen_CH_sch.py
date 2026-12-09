@@ -28,12 +28,12 @@
 линией без пересечения колонки реле: RELE, CURR, шина KH (4 катушки), 3V3 (X1 → X3) и четыре цепи панели ЛР
 (IN1_LR, IN2_LR, SDA_LR, SCL_LR).
 
-Запуск: python3 scripts/gen_CH_sch.py (из каталога scripts или корня репозитория); затем scripts/check_sch.py
+Запуск: python3 boards/CH/gen_CH_sch.py (из корня репозитория); затем scripts/check_sch.py
 """
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))  # общие модули electronics/scripts
 import doc_titles as dt                 # noqa: E402  наименования и обозначения
 import sch_common as sc                    # noqa: E402
 from sch_common import *                   # noqa: E402,F401,F403
@@ -42,7 +42,7 @@ sc.PROJECT = PROJECT = "CH"
 sc.ROOT_UUID = ROOT_UUID = "5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 sc.OX = 30.48        # таблицы разъёмов выросли до 38,1 мм — весь лист сдвинут правее левого поля рамки
 sc.FOOTPRINTS.clear()
-sc.FOOTPRINTS.update({                     # имена — те же, что будут в scripts/gen_CH_pcb.py (PLACE)
+sc.FOOTPRINTS.update({                     # имена — те же, что будут в boards/CH/gen_CH_pcb.py (PLACE)
     "X1": "manipulator:IDC-Header_2x06_P2.54mm_Vertical_D", "X2": "manipulator:JST_XH_B5B-XH-A_L",
     "X3": "manipulator:JST_XH_B4B-XH-A_L", "X4": "manipulator:TB_DG301-5.0_2P_V",
     "X5": "manipulator:TB_DG301-5.0_2P_V",

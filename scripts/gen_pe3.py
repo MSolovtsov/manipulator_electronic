@@ -13,7 +13,7 @@ scripts/doc_titles.py; правила оформления — корневой 
 Одинаковые позиции (совпали наименование и примечание) объединяются в одну строку.
 
 Запуск: python3 scripts/gen_pe3.py MC
-Результат: docs/<КОД>/Перечень элементов.pdf (в репозиторий не коммитится без команды).
+Результат: boards/<КОД>/docs/Перечень элементов.pdf (в репозиторий не коммитится без команды).
 Шрифт: TTF из lib/fonts/ положить в ~/.fonts и выполнить fc-cache -f.
 """
 import csv
@@ -441,7 +441,7 @@ def paginate(rows):
 
 def main():
     rows, total = build_rows(CODE)
-    out = ROOT / "docs" / CODE / f"{dt.doc_name('ПЭ3')}.pdf"
+    out = ROOT / "boards" / CODE / "docs" / f"{dt.doc_name('ПЭ3')}.pdf"
     out.parent.mkdir(parents=True, exist_ok=True)
     surf = cairo.PDFSurface(str(out), W * MM, H * MM)
     cr = cairo.Context(surf)

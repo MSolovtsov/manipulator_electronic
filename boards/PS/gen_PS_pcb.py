@@ -6,7 +6,7 @@
                                                     KiCad 10 читает и при сохранении переписывает в свой формат)
   lib/footprints/manipulator.pretty/*.kicad_mod  — посадочные места проекта (формат KiCad 8/9)
 
-Исходные данные посадочных мест — datasheet производителей (см. docs/PS-footprints.md):
+Исходные данные посадочных мест — datasheet производителей (см. boards/PS/README.md):
   Mornsun VRA(B)_YMD-10WR3 (2026.03), NCR NRP-15 (1C, вид снизу), Degson DG301-5.0 (чертёж 200102539),
   JST XH / VH — размеры библиотеки KiCad (проверить по чертежам JST перед заказом),
   SMC (DO-214AB), DO-41, радиальные R/C — стандартные.
@@ -22,12 +22,12 @@
   верхний ярус — входной узел (VD1, K1, VD2), зона +24V, изолированный U2 с X4 (остров → MC) внутри зоны;
   нижний ярус — зона модуля XL4015E (U1) с пазами и проводными пятаками, фильтр +5P (L1, C1, C2).
 
-Запуск: python3 scripts/gen_PS_pcb.py  (из корня репозитория electronics); затем scripts/check_pcb.py
+Запуск: python3 boards/PS/gen_PS_pcb.py  (из корня репозитория electronics); затем scripts/check_pcb.py
 """
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))  # общие модули electronics/scripts
 import doc_titles as dt                 # noqa: E402  наименования и обозначения
 import pcb_common as pc                    # noqa: E402
 from pcb_common import *                   # noqa: E402,F401,F403

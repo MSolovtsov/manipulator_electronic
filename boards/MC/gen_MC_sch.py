@@ -24,12 +24,12 @@ SDA — под ними), XS2 → XP10 (TX, RX), U1 → XS2 (KH), концеви
 стойками +5P (у кнопки) и 5V гнезда XS1. Стрелки-порты (17) только для цепей с несколькими потребителями:
 KH (кнопка → 4 платы CH), RELE2…RELE4 и MUX-RST/A0/A1 (обойти пучок линий XS1 → CH без пересечений нельзя).
 
-Запуск: python3 scripts/gen_MC_sch.py (из каталога scripts или корня репозитория); затем scripts/check_sch.py
+Запуск: python3 boards/MC/gen_MC_sch.py (из корня репозитория); затем scripts/check_sch.py
 """
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))  # общие модули electronics/scripts
 import doc_titles as dt                 # noqa: E402  наименования и обозначения
 import sch_common as sc                    # noqa: E402
 from sch_common import *                   # noqa: E402,F401,F403
@@ -39,7 +39,7 @@ sc.ROOT_UUID = ROOT_UUID = "3c7e9a10-5b2d-4e8f-9a61-0d4c2b7f6e55"
 sc.OX = 30.48        # таблицы разъёмов выросли до 38,1 мм — весь лист сдвинут правее левого поля рамки
 sc.OY = 7.62         # и ниже верхнего: узел схвата с FU1 упирался в верхнюю кромку рабочего поля
 sc.FOOTPRINTS.clear()
-sc.FOOTPRINTS.update({                     # те же имена, что в scripts/gen_MC_pcb.py (PLACE)
+sc.FOOTPRINTS.update({                     # те же имена, что в boards/MC/gen_MC_pcb.py (PLACE)
     "X1": "manipulator:JST_XH_B4B-XH-A_L", "X10": "manipulator:JST_XH_B4B-XH-A_R",
     "X3": "manipulator:JST_XH_B4B-XH-A_L", "X4": "manipulator:JST_XH_B2B-XH-A_L",
     "X2": "manipulator:JST_VH_B2P-VH_L", "X5": "manipulator:JST_VH_B2P-VH_L",

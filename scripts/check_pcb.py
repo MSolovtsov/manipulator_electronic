@@ -19,7 +19,7 @@
  11. разводка: переходов на цепь и изломов на дорожку не больше нормы — иначе виновата расстановка;
  12. высота компонентов (MAX_H) и доступ паяльником между низким и высоким корпусом.
 
-Запуск: python3 scripts/check_pcb.py [КОД]   (по умолчанию PS; читает scripts/gen_<КОД>_pcb.py как модуль)
+Запуск: python3 scripts/check_pcb.py [КОД]   (по умолчанию PS; читает boards/<КОД>/gen_<КОД>_pcb.py как модуль)
 Дополнительно рисует boards/<КОД>/<КОД>_preview.png (не для репозитория — файл в .gitignore).
 Переходные отверстия (via) учитываются как площадки своей цепи на обоих слоях.
 """
@@ -31,7 +31,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CODE = sys.argv[1] if len(sys.argv) > 1 else "PS"
 sys.path.insert(0, str(ROOT / "scripts"))
-spec = importlib.util.spec_from_file_location("gen", ROOT / "scripts" / f"gen_{CODE}_pcb.py")
+spec = importlib.util.spec_from_file_location("gen", ROOT / "boards" / CODE / f"gen_{CODE}_pcb.py")
 g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
 
 CLR = g.CLR

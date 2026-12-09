@@ -28,12 +28,12 @@
 3V3 и GND_L у ограничителей и диодов (по два вывода у каждого, линию туда не провести без пересечения
 сигнальных дорожек полосы) и для питания разъёмов.
 
-Запуск: python3 scripts/gen_LR_sch.py (из каталога scripts или корня репозитория); затем scripts/check_sch.py
+Запуск: python3 boards/LR/gen_LR_sch.py (из корня репозитория); затем scripts/check_sch.py
 """
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))  # общие модули electronics/scripts
 import doc_titles as dt                 # noqa: E402  наименования и обозначения
 import sch_common as sc                    # noqa: E402
 from sch_common import *                   # noqa: E402,F401,F403
@@ -42,7 +42,7 @@ sc.PROJECT = PROJECT = "LR"
 sc.ROOT_UUID = ROOT_UUID = "7b2e4d19-6c85-4a37-b0e2-1f6a8c35d947"
 sc.OX = 30.48        # таблицы разъёмов выросли до 38,1 мм — весь лист сдвинут правее левого поля рамки
 sc.FOOTPRINTS.clear()
-sc.FOOTPRINTS.update({                     # имена — те же, что будут в scripts/gen_LR_pcb.py (PLACE)
+sc.FOOTPRINTS.update({                     # имена — те же, что будут в boards/LR/gen_LR_pcb.py (PLACE)
     **{f"X{k}": "manipulator:JST_XH_B5B-XH-A_L" for k in range(1, 5)},
     **{f"X{k}": "manipulator:JST_XH_B5B-XH-A_L" for k in range(5, 9)},       # как X1…X4 (решение Mikhail 05.10.2026)
     "X9": "manipulator:JST_XH_B4B-XH-A_R", "DD1": "manipulator:DIP-16_W7.62mm",

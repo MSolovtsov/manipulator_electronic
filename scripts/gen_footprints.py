@@ -38,7 +38,7 @@ print(f"общая библиотека: записано {len(written)} мес�
 # write() не вызывается, файлы плат не меняются
 here = Path(__file__).resolve().parent
 for code in ("PS", "MC", "LR", "CH"):
-    cmd = (f"import sys; sys.path.insert(0, {str(here)!r}); import pcb_common as pc, gen_{code}_pcb as g\n"
+    cmd = (f"import sys; sys.path[:0] = [{str(here)!r}, {str(here.parent / 'boards' / code)!r}]; import pcb_common as pc, gen_{code}_pcb as g\n"
            f"for n, f in pc.FPS.items():\n"
            f"    (pc.OUT_FP / (n + '.kicad_mod')).write_text(f.lib_file(), encoding='utf-8')\n"
            f"print('gen_{code}_pcb: мест', len(pc.FPS), 'с моделью', sum(1 for f in pc.FPS.values() if f.model))")

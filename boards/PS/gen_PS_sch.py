@@ -25,8 +25,11 @@
   * позиционные обозначения по ГОСТ 2.710: R, C, L, VD, K, U, X;
   * каждый компонент несёт поля BaseID (ID в bom/Component_Base.xlsx) и Status.
 
-Запуск: python3 scripts/gen_PS_sch.py (из корня репозитория electronics)
+Запуск: python3 boards/PS/gen_PS_sch.py (из корня репозитория electronics)
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))  # общие модули electronics/scripts
 import doc_titles as dt                 # noqa: E402  наименования и обозначения
 import sch_common as sc
 from sch_common import *   # noqa: F401,F403 — помощники рисования и символы

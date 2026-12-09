@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Сверка цепей схемы и платы <КОД> (по умолчанию PS): netlist из boards/<КОД>/<КОД>.kicad_sch против назначений
-площадок в scripts/gen_PS_pcb.py (PLACE). Разбиение выводов на цепи должно совпадать с точностью до имён
+площадок в boards/PS/gen_PS_pcb.py (PLACE). Разбиение выводов на цепи должно совпадать с точностью до имён
 безымянных цепей; именованные (символы питания) должны совпадать по имени.
 
 Запуск: python3 scripts/check_sch_pcb.py   (из корня репозитория)
@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CODE = sys.argv[1] if len(sys.argv) > 1 else "PS"
 sys.path.insert(0, str(ROOT / "scripts"))
 SCH = ROOT / "boards" / CODE / f"{CODE}.kicad_sch"
-spec = importlib.util.spec_from_file_location("gen", ROOT / "scripts" / f"gen_{CODE}_pcb.py")
+spec = importlib.util.spec_from_file_location("gen", ROOT / "boards" / CODE / f"gen_{CODE}_pcb.py")
 g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
 
 s = SCH.read_text(encoding="utf-8")
