@@ -2122,6 +2122,247 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "manipulator:Relay_SPST_NO"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "Relay_SPST_NO"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Реле с одним замыкающим контактом (ГОСТ 2.755, 2.756); нумерация выводов условная, сверить по datasheet"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "Relay_SPST_NO_0_1"
+				(polyline
+					(pts
+						(xy -6.35 8.89) (xy -2.54 8.89)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -6.35 -3.175)
+					(end 6.35 3.175)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 8.89) (xy 3.81 11.43)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.175) (xy 0 9.525)
+					)
+					(stroke
+						(width 0.1524)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 8.89) (xy 5.08 10.16)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 8.89) (xy 6.35 8.89)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "A1"
+					(at -5.08 -4.445 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "A2"
+					(at 5.08 -4.445 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+			)
+			(symbol "Relay_SPST_NO_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 8.89 0)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 8.89 180)
+					(length 2.54)
+					(name "NO"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "manipulator:SIG_+24V_L_in"
 			(power global)
 			(pin_numbers
@@ -3082,6 +3323,332 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "manipulator:Tbl_X1_PS4"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "X"
+				(at -38.1 -21.34 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "Tbl_X1_PS4"
+				(at 0 -23.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Разъём, 4 контакта, таблицей (ГОСТ 2.702): колонки «Цепь», «Контакт»; выводы справа"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "Tbl_X1_PS4_0_1"
+				(polyline
+					(pts
+						(xy -17.78 7.62) (xy -17.78 -17.78)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62) (xy -38.1 7.62) (xy -38.1 -17.78) (xy 0 -17.78) (xy 0 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy -38.1 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy -38.1 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -7.62) (xy -38.1 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -12.7) (xy -38.1 -12.7)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Цепь"
+					(at -27.94 5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "+24V_IN"
+					(at -27.94 0 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "+24V_IN"
+					(at -27.94 -5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "GND_P"
+					(at -27.94 -10.16 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "GND_P"
+					(at -27.94 -15.24 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "Контакт"
+					(at -8.89 5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "1"
+					(at -8.89 0 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "2"
+					(at -8.89 -5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "3"
+					(at -8.89 -10.16 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "4"
+					(at -8.89 -15.24 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+			)
+			(symbol "Tbl_X1_PS4_1_1"
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "+24V_IN"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 180)
+					(length 2.54)
+					(name "+24V_IN"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -10.16 180)
+					(length 2.54)
+					(name "GND_P"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -15.24 180)
+					(length 2.54)
+					(name "GND_P"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 2.5 2.5)
@@ -5128,6 +5695,12 @@
 		(uuid "1f8c93cb-d5e1-4c77-b7e5-7386905e94d3")
 	)
 	(junction
+		(at 86.36 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22fd92ed-a2a8-44f2-af60-e0af30630094")
+	)
+	(junction
 		(at 133.35 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5168,6 +5741,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5bc61404-56e1-4f97-bfca-7d6ef4e67e33")
+	)
+	(junction
+		(at 85.09 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6734049d-8de8-439f-9ee0-43603a5fa807")
 	)
 	(junction
 		(at 226.06 100.33)
@@ -5218,10 +5797,6 @@
 		(uuid "fe36607a-205c-4784-82ae-9c354949b1f6")
 	)
 	(no_connect
-		(at 153.67 49.53)
-		(uuid "593a668b-fb21-419a-af50-37339611077d")
-	)
-	(no_connect
 		(at 255.27 166.37)
 		(uuid "8936c07a-5343-4a9d-abb0-1feffb817430")
 	)
@@ -5247,7 +5822,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 67.31) (xy 86.36 87.63)
+			(xy 86.36 72.39) (xy 86.36 87.63)
 		)
 		(stroke
 			(width 0.3048)
@@ -5264,6 +5839,16 @@
 			(type default)
 		)
 		(uuid "0a559824-4107-4107-afdc-2ee86e337f41")
+	)
+	(wire
+		(pts
+			(xy 83.82 72.39) (xy 86.36 72.39)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "0a58108a-0466-4532-857c-fa75a7360f4f")
 	)
 	(wire
 		(pts
@@ -5304,6 +5889,16 @@
 			(type default)
 		)
 		(uuid "10f0fc21-b461-41c8-9a10-079319dc051f")
+	)
+	(wire
+		(pts
+			(xy 85.09 67.31) (xy 85.09 62.23)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "128d2a17-c472-4c7e-894a-cf51eab45e98")
 	)
 	(wire
 		(pts
@@ -5364,16 +5959,6 @@
 			(type default)
 		)
 		(uuid "1f7e9f03-6924-4073-9857-0c584f863514")
-	)
-	(wire
-		(pts
-			(xy 83.82 67.31) (xy 86.36 67.31)
-		)
-		(stroke
-			(width 0.3048)
-			(type default)
-		)
-		(uuid "1fcc99d3-a938-409e-a744-e937f7bc27a1")
 	)
 	(wire
 		(pts
@@ -5617,7 +6202,17 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 54.61) (xy 226.06 54.61)
+			(xy 83.82 77.47) (xy 86.36 77.47)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "7d58a1e9-5fb5-429c-9e44-b9ce2d600465")
+	)
+	(wire
+		(pts
+			(xy 153.67 52.07) (xy 226.06 52.07)
 		)
 		(stroke
 			(width 0.3048)
@@ -5667,7 +6262,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 54.61) (xy 226.06 100.33)
+			(xy 226.06 52.07) (xy 226.06 100.33)
 		)
 		(stroke
 			(width 0.3048)
@@ -5804,6 +6399,16 @@
 			(type default)
 		)
 		(uuid "be65592c-5632-4185-af2e-1f25aa35d6a4")
+	)
+	(wire
+		(pts
+			(xy 83.82 67.31) (xy 85.09 67.31)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "c402b99c-5112-4a5d-9981-cca507e30567")
 	)
 	(wire
 		(pts
@@ -6121,7 +6726,7 @@
 			)
 		)
 		(property "Value" "+5P"
-			(at 251.46 47.244 0)
+			(at 251.46 46.228 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6632,7 +7237,7 @@
 		(dnp no)
 		(uuid "2e5e0b95-9e12-5644-a3b9-f4cb6094354c")
 		(property "Reference" "C1"
-			(at 127 143.51 0)
+			(at 129.286 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6645,7 +7250,7 @@
 			)
 		)
 		(property "Value" "470 мкФ 16 В"
-			(at 127 148.59 0)
+			(at 130.81 154.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6775,7 +7380,7 @@
 			)
 		)
 		(property "Value" "GND_P"
-			(at 247.65 80.01 0)
+			(at 247.65 81.026 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7287,7 +7892,7 @@
 		(dnp no)
 		(uuid "56c1eb92-4f30-5fd3-af43-eea0940a4d44")
 		(property "Reference" "X3"
-			(at 198.62 136.52 0)
+			(at 197.104 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7431,7 +8036,7 @@
 			)
 		)
 		(property "Value" "100 нФ"
-			(at 161.29 140.97 0)
+			(at 161.036 139.954 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7918,7 +8523,7 @@
 			)
 		)
 		(property "Value" "150 Ом"
-			(at 246.38 66.04 0)
+			(at 247.396 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8035,7 +8640,7 @@
 			)
 		)
 		(property "Value" "+5P"
-			(at 181.61 123.444 0)
+			(at 181.61 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8782,7 +9387,7 @@
 			)
 		)
 		(property "Value" "GND_P"
-			(at 35.56 163.83 0)
+			(at 35.306 164.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8932,7 +9537,7 @@
 		)
 	)
 	(symbol
-		(lib_id "manipulator:Relay_SPDT")
+		(lib_id "manipulator:Relay_SPST_NO")
 		(at 144.78 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -8954,7 +9559,7 @@
 				)
 			)
 		)
-		(property "Value" "NRP-15-C-24D"
+		(property "Value" "NRP-15-A-24D"
 			(at 148.336 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9031,7 +9636,7 @@
 				)
 			)
 		)
-		(property "Note" "Контакт COM–NO рвёт шину +24; катушка 24 В: A1 — +24V_IN, A2 — на GND_P через контакт кнопки E-002 (X2)"
+		(property "Note" "Контакт COM–NO (исполнение 1A, 30 А / 28 В DC) рвёт шину +24; катушка 24 В: A1 — +24V_IN, A2 — на GND_P через контакт кнопки (X2); VD2 гасит выброс катушки"
 			(at 144.78 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9055,9 +9660,6 @@
 		)
 		(pin "4"
 			(uuid "b465ab45-fbd6-405c-93fb-e9301656d5e7")
-		)
-		(pin "5"
-			(uuid "e4160915-d27c-471b-95ad-dd21bdfdedf5")
 		)
 		(instances
 			(project "PS"
@@ -9158,7 +9760,7 @@
 		)
 	)
 	(symbol
-		(lib_id "manipulator:Tbl_X1_PS")
+		(lib_id "manipulator:Tbl_X1_PS4")
 		(at 81.28 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -9169,7 +9771,7 @@
 		(dnp no)
 		(uuid "df36590a-74bc-5423-931b-e45c3bb9f102")
 		(property "Reference" "X1"
-			(at 41.14 71.75 0)
+			(at 42.926 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9181,8 +9783,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DG301-5.0-02P-12"
-			(at 40.64 74.35 0)
+		(property "Value" "DG301-5.0-04P-12"
+			(at 40.64 84.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9195,7 +9797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "manipulator:TB_DG301-5.0_2P"
+		(property "Footprint" "manipulator:TB_DG301-5.0_4P"
 			(at 81.28 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9234,7 +9836,7 @@
 				)
 			)
 		)
-		(property "BaseID" "E-017"
+		(property "BaseID" "E-100"
 			(at 81.28 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9260,7 +9862,7 @@
 				)
 			)
 		)
-		(property "Назначение" "Вход +24 от гнезда через предохранитель: 1 — +24, 2 — GND"
+		(property "Назначение" "Вход +24 от блока питания через предохранитель 25 А, по 2 контакта на полюс (15 А на контакт): 1, 2 — +24V_IN; 3, 4 — GND_P; провод 2 × 1,5 мм² на полюс; посадочное место создать"
 			(at 81.28 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9278,6 +9880,12 @@
 		)
 		(pin "2"
 			(uuid "20eaca72-b75c-4728-9898-c637c8f11e01")
+		)
+		(pin "3"
+			(uuid "853314ed-dd99-4d0b-8787-a810d569f013")
+		)
+		(pin "4"
+			(uuid "711916db-9000-45bc-b29e-67dc3ab720e0")
 		)
 		(instances
 			(project "PS"
@@ -9671,7 +10279,7 @@
 			)
 		)
 		(property "Value" "DPO-3.0-22"
-			(at 111.76 133.35 0)
+			(at 111.506 130.048 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

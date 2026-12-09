@@ -712,6 +712,461 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "manipulator:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "VD"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Диод (ГОСТ 2.730): 1 — катод, 2 — анод"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.032) (xy -2.54 -2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.032) (xy 2.54 -2.032) (xy -2.54 0) (xy 2.54 2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "manipulator:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "VD"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Диод (ГОСТ 2.730): 1 — катод, 2 — анод"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.032) (xy -2.54 -2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.032) (xy 2.54 -2.032) (xy -2.54 0) (xy 2.54 2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "manipulator:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FU"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Предохранитель самовосстанавливающийся (ГОСТ 2.727)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(polyline
+					(pts
+						(xy -7.62 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -5.08 -2.032)
+					(end 5.08 2.032)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "manipulator:GND_L"
 			(power global)
 			(pin_numbers
@@ -1025,7 +1480,7 @@
 					)
 				)
 			)
-			(property "Description" "Модуль датчика тока ACS712-20A (устройство, ГОСТ 2.702): 4 IP+, 5 IP- — измеряемая цепь; 1 VCC, 2 OUT, 3 GND — сигнальная часть; нумерация условная"
+			(property "Description" "Модуль датчика тока ACS712-30A (устройство, ГОСТ 2.702): 4 IP+, 5 IP- — измеряемая цепь; 1 VCC, 2 OUT, 3 GND — сигнальная часть; нумерация условная"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1084,7 +1539,7 @@
 						)
 					)
 				)
-				(text "20 А"
+				(text "30 А"
 					(at 0 1.27 0)
 					(effects
 						(font
@@ -3023,6 +3478,134 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "manipulator:SIG_+5P_L_in"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "+5P"
+				(at -3.175 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Порт сигнала: глобальная цепь +5P"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "SIG_+5P_L_in_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 0 0) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SIG_+5P_L_in_1_1"
+				(pin power_in line
+					(at 0 0 0)
+					(length 0)
+					(hide yes)
+					(name "+5P"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "manipulator:SIG_+5P_R_out"
 			(power global)
 			(pin_numbers
@@ -3774,6 +4357,262 @@
 					(length 0)
 					(hide yes)
 					(name "CURR"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "manipulator:SIG_EN_L_in"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "EN"
+				(at -3.175 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Порт сигнала: глобальная цепь EN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "SIG_EN_L_in_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 0 0) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SIG_EN_L_in_1_1"
+				(pin power_in line
+					(at 0 0 0)
+					(length 0)
+					(hide yes)
+					(name "EN"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "manipulator:SIG_EN_R_out"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "EN"
+				(at 3.175 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Порт сигнала: глобальная цепь EN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "SIG_EN_R_out_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.635) (xy 2.54 0) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SIG_EN_R_out_1_1"
+				(pin power_in line
+					(at 0 0 0)
+					(length 0)
+					(hide yes)
+					(name "EN"
 						(effects
 							(font
 								(size 2.5 2.5)
@@ -5054,6 +5893,134 @@
 					(length 0)
 					(hide yes)
 					(name "KH"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "manipulator:SIG_M-_IBT2_L_in"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "M-_IBT2"
+				(at -3.175 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Порт сигнала: глобальная цепь M-_IBT2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "SIG_M-_IBT2_L_in_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 0 0) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SIG_M-_IBT2_L_in_1_1"
+				(pin power_in line
+					(at 0 0 0)
+					(length 0)
+					(hide yes)
+					(name "M-_IBT2"
 						(effects
 							(font
 								(size 2.5 2.5)
@@ -8017,12 +8984,412 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "manipulator:Tbl_X6_CH"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "X"
+				(at 0 -26.42 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Value" "Tbl_X6_CH"
+				(at 0 -28.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Разъём, 5 контактов, таблицей (ГОСТ 2.702): колонки «Контакт», «Цепь»; выводы слева"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(face "GOST 2.304")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(symbol "Tbl_X6_CH_0_1"
+				(polyline
+					(pts
+						(xy 0 7.62) (xy 38.1 7.62) (xy 38.1 -22.86) (xy 0 -22.86) (xy 0 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 38.1 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 38.1 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -7.62) (xy 38.1 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -12.7) (xy 38.1 -12.7)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -17.78) (xy 38.1 -17.78)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 17.78 7.62) (xy 17.78 -22.86)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Контакт"
+					(at 8.89 5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "1"
+					(at 8.89 0 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "2"
+					(at 8.89 -5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "3"
+					(at 8.89 -10.16 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "4"
+					(at 8.89 -15.24 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "5"
+					(at 8.89 -20.32 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "Цепь"
+					(at 27.94 5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "GND_P"
+					(at 27.94 0 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "+5P"
+					(at 27.94 -5.08 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "EN"
+					(at 27.94 -10.16 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "RPWM"
+					(at 27.94 -15.24 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+				(text "LPWM"
+					(at 27.94 -20.32 0)
+					(effects
+						(font
+							(face "GOST 2.304")
+							(size 2.5 2.5)
+							(italic yes)
+						)
+					)
+				)
+			)
+			(symbol "Tbl_X6_CH_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "GND_P"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -5.08 0)
+					(length 2.54)
+					(name "+5P"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -10.16 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -15.24 0)
+					(length 2.54)
+					(name "RPWM"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -20.32 0)
+					(length 2.54)
+					(name "LPWM"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 2.5 2.5)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 129.54 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08dab6c6-3ad2-4d52-a537-b7dac0395f41")
 	)
 	(junction
 		(at 241.3 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3cdae1f5-4540-4793-befc-6e5d34158cd4")
+	)
+	(junction
+		(at 177.8 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b6a316a-6372-407d-819c-ee3096b3ff3e")
+	)
+	(junction
+		(at 129.54 246.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d302b1f-272d-4ce7-9753-cab745c840cd")
+	)
+	(junction
+		(at 167.64 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73043a43-ea0f-4704-8c0b-d1279b63cad2")
 	)
 	(junction
 		(at 242.57 87.63)
@@ -8037,20 +9404,8 @@
 		(uuid "fdc5d2aa-bfbe-40e0-859f-8cf5f7c415a3")
 	)
 	(no_connect
-		(at 292.1 52.07)
-		(uuid "0fdc60ed-f09d-59ce-b507-cf3bdfa16284")
-	)
-	(no_connect
-		(at 292.1 57.15)
-		(uuid "65d2062a-350a-570e-8aea-b466b21342f8")
-	)
-	(no_connect
 		(at 339.09 71.12)
 		(uuid "92be9aa6-c723-52b2-a988-919eca6b225f")
-	)
-	(no_connect
-		(at 303.53 71.12)
-		(uuid "b5af100a-0587-5a5a-a0f9-d49f8a441aed")
 	)
 	(wire
 		(pts
@@ -8074,13 +9429,23 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 170.18) (xy 288.29 170.18)
+			(xy 157.48 207.01) (xy 152.4 207.01)
 		)
 		(stroke
 			(width 0.3048)
 			(type default)
 		)
 		(uuid "06ac2405-ec17-43a1-bfb6-9fa273bbc00a")
+	)
+	(wire
+		(pts
+			(xy 284.48 41.91) (xy 289.56 41.91)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "0795a8bd-ba0f-4b79-98d7-c4a0f4f17892")
 	)
 	(wire
 		(pts
@@ -8114,13 +9479,33 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 179.07) (xy 236.22 179.07)
+			(xy 95.25 223.52) (xy 100.33 223.52)
 		)
 		(stroke
 			(width 0.3048)
 			(type default)
 		)
 		(uuid "10b114ac-66d2-40a7-bcdd-b1aa0f231da1")
+	)
+	(wire
+		(pts
+			(xy 144.78 236.22) (xy 149.86 236.22)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "137afd67-1d23-4d54-bac6-88b863b67ea0")
+	)
+	(wire
+		(pts
+			(xy 177.8 252.73) (xy 177.8 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "14ca9796-09c1-499c-9ed7-23df0b3e21be")
 	)
 	(wire
 		(pts
@@ -8141,6 +9526,16 @@
 			(type default)
 		)
 		(uuid "15904a05-8a24-49d8-8b59-c607c14d6278")
+	)
+	(wire
+		(pts
+			(xy 167.64 256.54) (xy 167.64 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "1744da02-ac6c-4090-adcb-a9383d5f5abc")
 	)
 	(wire
 		(pts
@@ -8254,7 +9649,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 196.85) (xy 208.28 201.93)
+			(xy 72.39 241.3) (xy 72.39 246.38)
 		)
 		(stroke
 			(width 0.3048)
@@ -8264,7 +9659,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 201.93) (xy 265.43 201.93)
+			(xy 95.25 246.38) (xy 129.54 246.38)
 		)
 		(stroke
 			(width 0.3048)
@@ -8324,7 +9719,17 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 170.18) (xy 265.43 165.1)
+			(xy 144.78 251.46) (xy 147.32 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "371551dd-20ae-4765-9ad7-4009e8483fad")
+	)
+	(wire
+		(pts
+			(xy 129.54 207.01) (xy 129.54 201.93)
 		)
 		(stroke
 			(width 0.3048)
@@ -8334,7 +9739,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 170.18) (xy 265.43 170.18)
+			(xy 134.62 207.01) (xy 129.54 207.01)
 		)
 		(stroke
 			(width 0.3048)
@@ -8354,7 +9759,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 57.15) (xy 264.16 57.15)
+			(xy 261.62 57.15) (xy 289.56 57.15)
 		)
 		(stroke
 			(width 0.3048)
@@ -8394,7 +9799,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 52.07) (xy 264.16 52.07)
+			(xy 241.3 52.07) (xy 289.56 52.07)
 		)
 		(stroke
 			(width 0.3048)
@@ -8404,13 +9809,23 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 196.85) (xy 208.28 196.85)
+			(xy 77.47 241.3) (xy 72.39 241.3)
 		)
 		(stroke
 			(width 0.3048)
 			(type default)
 		)
 		(uuid "46397e3e-9446-49b9-adad-7521d0e60f95")
+	)
+	(wire
+		(pts
+			(xy 284.48 46.99) (xy 289.56 46.99)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "46636f4c-0b5d-47b2-91b9-08a6223eeb39")
 	)
 	(wire
 		(pts
@@ -8564,7 +9979,17 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 179.07) (xy 236.22 173.99)
+			(xy 162.56 251.46) (xy 167.64 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "69c5cca7-cb3d-4a4e-806d-14821eca90ee")
+	)
+	(wire
+		(pts
+			(xy 100.33 223.52) (xy 100.33 218.44)
 		)
 		(stroke
 			(width 0.3048)
@@ -8574,13 +9999,23 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 179.07) (xy 293.37 184.15)
+			(xy 157.48 215.9) (xy 157.48 220.98)
 		)
 		(stroke
 			(width 0.3048)
 			(type default)
 		)
 		(uuid "6df9b27f-7e06-41c9-af7b-d2f890ed6af7")
+	)
+	(wire
+		(pts
+			(xy 129.54 246.38) (xy 129.54 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "70ae6e36-b672-445c-a511-4cbf525ce7a6")
 	)
 	(wire
 		(pts
@@ -8704,13 +10139,13 @@
 	)
 	(wire
 		(pts
-			(xy 350.52 71.12) (xy 350.52 55.88)
+			(xy 129.54 236.22) (xy 129.54 246.38)
 		)
 		(stroke
 			(width 0.3048)
 			(type default)
 		)
-		(uuid "8cfa32e9-0148-417b-b834-40ca8e9ae597")
+		(uuid "8f883a40-14a6-4837-95b4-82392c5da6f6")
 	)
 	(wire
 		(pts
@@ -8724,6 +10159,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 251.46) (xy 182.88 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "92963935-151a-46f3-80c2-91acd1d21200")
+	)
+	(wire
+		(pts
 			(xy 238.76 135.89) (xy 243.84 135.89)
 		)
 		(stroke
@@ -8734,7 +10179,7 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 179.07) (xy 293.37 179.07)
+			(xy 152.4 215.9) (xy 157.48 215.9)
 		)
 		(stroke
 			(width 0.3048)
@@ -8774,23 +10219,13 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 44.45) (xy 278.13 45.72)
+			(xy 284.48 36.83) (xy 289.56 36.83)
 		)
 		(stroke
 			(width 0.3048)
 			(type default)
 		)
-		(uuid "a2b6759d-e1e7-4b2a-be97-bbb8a1a45c67")
-	)
-	(wire
-		(pts
-			(xy 265.43 201.93) (xy 265.43 179.07)
-		)
-		(stroke
-			(width 0.3048)
-			(type default)
-		)
-		(uuid "a4ec3cca-fe66-4b59-b21c-6b74b8b8891a")
+		(uuid "a237797d-e2bd-4d9b-acb1-370d66333291")
 	)
 	(wire
 		(pts
@@ -8834,16 +10269,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 52.07) (xy 292.1 52.07)
-		)
-		(stroke
-			(width 0.3048)
-			(type default)
-		)
-		(uuid "abeac604-2583-4e2a-940a-19bda116aa8f")
-	)
-	(wire
-		(pts
 			(xy 339.09 71.12) (xy 350.52 71.12)
 		)
 		(stroke
@@ -8851,6 +10276,26 @@
 			(type default)
 		)
 		(uuid "ac6a5b25-e799-48a6-b3b2-8c88689e99a8")
+	)
+	(wire
+		(pts
+			(xy 167.64 267.97) (xy 167.64 266.7)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "ad2757c2-f6f9-4413-9b4a-c9d90438fe22")
+	)
+	(wire
+		(pts
+			(xy 129.54 236.22) (xy 134.62 236.22)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "ae766073-50fa-4051-8735-dfabe5884971")
 	)
 	(wire
 		(pts
@@ -8904,16 +10349,6 @@
 	)
 	(wire
 		(pts
-			(xy 303.53 57.15) (xy 303.53 71.12)
-		)
-		(stroke
-			(width 0.3048)
-			(type default)
-		)
-		(uuid "b66471ab-e14e-4717-9422-1949aa1b7040")
-	)
-	(wire
-		(pts
 			(xy 232.41 34.29) (xy 232.41 43.18)
 		)
 		(stroke
@@ -8924,7 +10359,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 179.07) (xy 270.51 179.07)
+			(xy 129.54 215.9) (xy 134.62 215.9)
 		)
 		(stroke
 			(width 0.3048)
@@ -9014,6 +10449,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 251.46) (xy 177.8 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "d0738507-0c18-4137-b229-b236d7f66ff6")
+	)
+	(wire
+		(pts
 			(xy 71.12 170.18) (xy 76.2 170.18)
 		)
 		(stroke
@@ -9034,6 +10479,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 251.46) (xy 134.62 251.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "d55a3d79-1fe3-40ca-8998-8aa64865d4df")
+	)
+	(wire
+		(pts
 			(xy 209.55 97.79) (xy 209.55 102.87)
 		)
 		(stroke
@@ -9041,16 +10496,6 @@
 			(type default)
 		)
 		(uuid "d6566e98-8043-4afd-9f01-2b7635f1da2a")
-	)
-	(wire
-		(pts
-			(xy 278.13 69.85) (xy 278.13 74.93)
-		)
-		(stroke
-			(width 0.3048)
-			(type default)
-		)
-		(uuid "dd5028bd-3e70-48a5-aba6-536ded2a0fbd")
 	)
 	(wire
 		(pts
@@ -9074,7 +10519,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 173.99) (xy 213.36 179.07)
+			(xy 77.47 218.44) (xy 77.47 223.52)
 		)
 		(stroke
 			(width 0.3048)
@@ -9084,7 +10529,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 158.75) (xy 213.36 158.75)
+			(xy 69.85 203.2) (xy 77.47 203.2)
 		)
 		(stroke
 			(width 0.3048)
@@ -9114,7 +10559,7 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 170.18) (xy 293.37 165.1)
+			(xy 157.48 207.01) (xy 157.48 201.93)
 		)
 		(stroke
 			(width 0.3048)
@@ -9144,16 +10589,6 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 57.15) (xy 303.53 57.15)
-		)
-		(stroke
-			(width 0.3048)
-			(type default)
-		)
-		(uuid "eb90c0f9-edd4-44c7-8e8e-2480af06ede6")
-	)
-	(wire
-		(pts
 			(xy 209.55 36.83) (xy 209.55 35.56)
 		)
 		(stroke
@@ -9174,7 +10609,17 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 196.85) (xy 231.14 201.93)
+			(xy 129.54 236.22) (xy 129.54 215.9)
+		)
+		(stroke
+			(width 0.3048)
+			(type default)
+		)
+		(uuid "f515b4f4-adac-4d04-87c9-8d249fa8cb4b")
+	)
+	(wire
+		(pts
+			(xy 95.25 241.3) (xy 95.25 246.38)
 		)
 		(stroke
 			(width 0.3048)
@@ -9426,6 +10871,93 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:SIG_+5P_L_in")
+		(at 284.48 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07dece75-77c4-4f86-8977-18d9b9a587ce")
+		(property "Reference" "#PWR057"
+			(at 287.02 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Value" "+5P"
+			(at 277.876 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 284.48 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "599b33b6-5fd3-40c7-8888-82b13726cccb")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -9745,6 +11277,134 @@
 		)
 	)
 	(symbol
+		(lib_id "manipulator:D")
+		(at 139.7 251.46 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11d23e03-8d24-4fdc-842d-7290225d75af")
+		(property "Reference" "VD2"
+			(at 139.7 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 139.7 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" "manipulator:D_DO-35_P7.62mm"
+			(at 139.7 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "BaseID" "E-107"
+			(at 139.7 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 139.7 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Note" "Не пускает отрицательное напряжение узла катушки на вход EN (INH не ниже −0,3 В)"
+			(at 139.7 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46b06143-44bf-4b69-92e5-473f7d66b668")
+		)
+		(pin "2"
+			(uuid "dca972b1-d4ba-4eeb-80c8-6dc909112969")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "VD2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "manipulator:Relay_SPDT_R")
 		(at 137.16 82.55 0)
 		(unit 1)
@@ -9883,7 +11543,7 @@
 	)
 	(symbol
 		(lib_id "manipulator:+24V_M")
-		(at 293.37 165.1 0)
+		(at 157.48 201.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9893,7 +11553,7 @@
 		(dnp no)
 		(uuid "12821075-927b-5fac-98bb-62ac2e39b254")
 		(property "Reference" "#PWR046"
-			(at 295.91 161.29 0)
+			(at 160.02 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9906,7 +11566,7 @@
 			)
 		)
 		(property "Value" "+24V_M"
-			(at 293.37 161.544 0)
+			(at 157.48 198.374 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9918,7 +11578,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 293.37 165.1 0)
+			(at 157.48 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9931,7 +11591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 293.37 165.1 0)
+			(at 157.48 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9944,7 +11604,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 293.37 165.1 0)
+			(at 157.48 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10375,7 +12035,7 @@
 	)
 	(symbol
 		(lib_id "manipulator:+24V")
-		(at 265.43 165.1 0)
+		(at 129.54 201.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10385,7 +12045,7 @@
 		(dnp no)
 		(uuid "1c20e66f-7ab8-554b-98ea-74dd30394313")
 		(property "Reference" "#PWR043"
-			(at 267.97 161.29 0)
+			(at 132.08 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10398,7 +12058,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 265.43 161.544 0)
+			(at 129.54 198.374 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10410,7 +12070,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 165.1 0)
+			(at 129.54 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10423,7 +12083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 165.1 0)
+			(at 129.54 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10436,7 +12096,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 165.1 0)
+			(at 129.54 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11317,7 +12977,7 @@
 		(dnp no)
 		(uuid "34b470ee-cc9f-5a11-958d-a90b25617f02")
 		(property "Reference" "X5"
-			(at 325.62 179.7 0)
+			(at 325.628 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11448,7 +13108,7 @@
 		(dnp no)
 		(uuid "357f86ef-e583-5a18-9d07-f9d5fa39307b")
 		(property "Reference" "DA2"
-			(at 334.772 58.166 0)
+			(at 340.614 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11457,11 +13117,11 @@
 					(size 3.5 3.5)
 					(italic yes)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "ACS712-20A"
-			(at 334.772 63.246 0)
+		(property "Value" "ACS712-30A"
+			(at 340.106 81.534 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11470,7 +13130,7 @@
 					(size 2.5 2.5)
 					(italic yes)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "manipulator:Module_ACS712"
@@ -11538,7 +13198,7 @@
 				)
 			)
 		)
-		(property "Note" "Датчик тока в цепи двигателя, 100 мВ/А; сигнальная часть питается от острова (+5V_L, GND_L), измеряемая цепь — силовая; нумерация выводов условная"
+		(property "Note" "Датчик тока в цепи двигателя, 66 мВ/А (±30 А); сигнальная часть питается от острова (+5V_L, GND_L), измеряемая цепь — силовая: M− модуля IBT-2 → IP+, IP− → FU1 → двигатель"
 			(at 323.85 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11933,7 +13593,7 @@
 	)
 	(symbol
 		(lib_id "manipulator:R")
-		(at 213.36 166.37 0)
+		(at 77.47 210.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11943,7 +13603,7 @@
 		(dnp no)
 		(uuid "3ebb1fa6-7773-545f-852e-426b15415d67")
 		(property "Reference" "R3"
-			(at 217.17 163.195 0)
+			(at 81.28 207.645 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11956,7 +13616,7 @@
 			)
 		)
 		(property "Value" "150 Ом"
-			(at 217.17 169.545 0)
+			(at 81.026 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11969,7 +13629,7 @@
 			)
 		)
 		(property "Footprint" "manipulator:R_Axial_P10.16mm_V"
-			(at 213.36 166.37 0)
+			(at 77.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11982,7 +13642,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 166.37 0)
+			(at 77.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11995,7 +13655,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 213.36 166.37 0)
+			(at 77.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12008,7 +13668,7 @@
 			)
 		)
 		(property "BaseID" "E-036"
-			(at 213.36 166.37 0)
+			(at 77.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12021,7 +13681,7 @@
 			)
 		)
 		(property "Status" "Утверждено"
-			(at 213.36 166.37 0)
+			(at 77.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12034,7 +13694,7 @@
 			)
 		)
 		(property "Note" "Ток светодиода U3 (RELE), не более 10 мА"
-			(at 213.36 166.37 0)
+			(at 77.47 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12056,6 +13716,136 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:Fuse")
+		(at 350.52 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f12ebed-df8b-4fac-b181-077a7923ffc9")
+		(property "Reference" "FU1"
+			(at 359.156 61.468 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MF-R600"
+			(at 364.236 65.786 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "manipulator:Fuse_PTC_Radial_MF-R600"
+			(at 350.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 350.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "BaseID" "E-103"
+			(at 350.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 350.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Note" "Самовосстанавливающийся предохранитель цепи двигателя: Ihold 6 А, Itrip 12 А, 30 В; на плате — под провода от IP− датчика и к двигателю; посадочное место создать (шаг выводов сверить)"
+			(at 350.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d994107-41d9-4002-b76f-13a26065566d")
+		)
+		(pin "2"
+			(uuid "4ffb8dc7-8d8f-45db-91a1-1671e9beaf9c")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "FU1")
 					(unit 1)
 				)
 			)
@@ -12232,6 +14022,93 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:GND_P")
+		(at 177.8 267.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b0d1a59-130d-41d6-9d88-78878c579fae")
+		(property "Reference" "#PWR062"
+			(at 180.34 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 178.054 273.304 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68331ca1-5e1d-4165-8310-065b068aaa47")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -12590,8 +14467,8 @@
 		)
 	)
 	(symbol
-		(lib_id "manipulator:Module_DRV8871")
-		(at 278.13 57.15 0)
+		(lib_id "manipulator:SIG_GND_P_L_out")
+		(at 284.48 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12599,22 +14476,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6275bdf9-9d16-53d6-b42c-4cf3bc11fea0")
-		(property "Reference" "DA1"
-			(at 290.83 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 3.5 3.5)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DRV8871"
-			(at 290.83 44.45 0)
+		(uuid "5fe508e6-f41d-408b-a3c3-a95bab17ee00")
+		(property "Reference" "#PWR056"
+			(at 287.02 33.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12623,11 +14488,22 @@
 					(size 2.5 2.5)
 					(italic yes)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "manipulator:Module_DRV8871"
-			(at 278.13 57.15 0)
+		(property "Value" "GND_P"
+			(at 276.098 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12640,7 +14516,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 57.15 0)
+			(at 284.48 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12653,7 +14529,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 278.13 57.15 0)
+			(at 284.48 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12664,68 +14540,14 @@
 					(italic yes)
 				)
 			)
-		)
-		(property "BaseID" "E-030"
-			(at 278.13 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Status" "Утверждено"
-			(at 278.13 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Note" "Модуль драйвера ДПТ, 6,5–45 В; ток канала 1,2 А номинал (двигатель E-041); нумерация выводов условная, сверить по шелкографии"
-			(at 278.13 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "6a372375-1a7a-41c4-be93-fae3e91ab92d")
-		)
-		(pin "4"
-			(uuid "dd50757a-f949-454a-b8d5-44117e8d86f9")
 		)
 		(pin "1"
-			(uuid "b4bde792-0373-470c-a0fd-23ed6cf795e9")
-		)
-		(pin "2"
-			(uuid "a28947c0-f6d8-46f7-8e4c-7131c6ef280f")
-		)
-		(pin "5"
-			(uuid "8059c78c-44f3-49ac-8937-e9bbff4ca772")
-		)
-		(pin "6"
-			(uuid "960962fa-f2b9-450a-9d56-4a74944e68de")
+			(uuid "8281ba07-f3f9-452e-84a7-b02fda00169e")
 		)
 		(instances
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
-					(reference "DA1")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -12820,8 +14642,7 @@
 	)
 	(symbol
 		(lib_id "manipulator:OptoRelay_KR293")
-		(at 222.25 187.96 0)
-		(mirror y)
+		(at 86.36 232.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12831,7 +14652,7 @@
 		(dnp no)
 		(uuid "6934f9d9-1d1c-5414-82d7-25c4b3cccfb6")
 		(property "Reference" "U3"
-			(at 245.11 186.69 0)
+			(at 81.788 222.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12844,7 +14665,7 @@
 			)
 		)
 		(property "Value" "КР293КП2Б"
-			(at 203.2 186.69 0)
+			(at 79.502 243.078 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12857,7 +14678,7 @@
 			)
 		)
 		(property "Footprint" "manipulator:DIP-6_W7.62mm"
-			(at 222.25 187.96 0)
+			(at 86.36 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12870,7 +14691,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 187.96 0)
+			(at 86.36 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12883,7 +14704,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 187.96 0)
+			(at 86.36 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12896,7 +14717,7 @@
 			)
 		)
 		(property "BaseID" "E-035"
-			(at 222.25 187.96 0)
+			(at 86.36 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12909,7 +14730,7 @@
 			)
 		)
 		(property "Status" "Утверждено"
-			(at 222.25 187.96 0)
+			(at 86.36 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12921,8 +14742,8 @@
 				)
 			)
 		)
-		(property "Note" "Оптореле сигнала RELE: коммутирует катушку K5 (24 мА) от +5P; нумерация выводов сверить по ТУ"
-			(at 222.25 187.96 0)
+		(property "Note" "Оптореле сигнала RELE: ключ подаёт +24V на катушку K5 (39 мА); от узла катушки берётся EN драйвера (VD2, R8, VD3, R9)"
+			(at 86.36 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13043,93 +14864,6 @@
 		)
 	)
 	(symbol
-		(lib_id "manipulator:GND_L")
-		(at 355.6 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6a931f45-80fe-486b-9ee0-27c6c1ed6003")
-		(property "Reference" "#PWR056"
-			(at 351.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 3.5 3.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Value" "MOTOR+"
-			(at 363.982 51.816 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 355.6 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 355.6 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 355.6 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0623c985-142a-4085-badd-9d01dd664e69")
-		)
-		(instances
-			(project "CH"
-				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "manipulator:SIG_IN2_LR_R_out")
 		(at 76.2 111.76 0)
 		(unit 1)
@@ -13220,7 +14954,7 @@
 	)
 	(symbol
 		(lib_id "manipulator:GND_L")
-		(at 208.28 201.93 0)
+		(at 72.39 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13230,7 +14964,7 @@
 		(dnp no)
 		(uuid "6c930ad3-0938-535b-a1d8-0890f7fa4e40")
 		(property "Reference" "#PWR031"
-			(at 210.82 198.12 0)
+			(at 74.93 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13243,7 +14977,7 @@
 			)
 		)
 		(property "Value" "GND_L"
-			(at 208.28 205.74 0)
+			(at 72.39 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13255,7 +14989,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 201.93 0)
+			(at 72.39 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13268,7 +15002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 201.93 0)
+			(at 72.39 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13281,7 +15015,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208.28 201.93 0)
+			(at 72.39 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13442,6 +15176,93 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:SIG_M-_IBT2_L_in")
+		(at 303.53 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "725ed921-1dbb-4ecb-9ff1-800b475f3509")
+		(property "Reference" "#PWR059"
+			(at 306.07 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Value" "M-_IBT2"
+			(at 295.148 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 303.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 303.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 303.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a01a9708-1fb6-47dd-ba11-0502722a5dd0")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -13661,93 +15482,6 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "manipulator:GND_P")
-		(at 278.13 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7c8a0942-0760-5029-a997-6c7113395bfe")
-		(property "Reference" "#PWR045"
-			(at 280.67 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 3.5 3.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Value" "GND_P"
-			(at 277.876 79.502 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 278.13 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 278.13 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 2.5 2.5)
-					(italic yes)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72e80c13-abad-446c-a89d-25982005a3c7")
-		)
-		(instances
-			(project "CH"
-				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
-					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -14067,8 +15801,8 @@
 		)
 	)
 	(symbol
-		(lib_id "manipulator:GND_P")
-		(at 293.37 184.15 0)
+		(lib_id "manipulator:R")
+		(at 154.94 251.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14076,10 +15810,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8befe817-24cb-5384-81ae-55304e32bb9a")
-		(property "Reference" "#PWR047"
-			(at 295.91 180.34 0)
-			(hide yes)
+		(uuid "85c08d09-eebd-40be-b82a-1eee7a369291")
+		(property "Reference" "R8"
+			(at 154.94 247.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14090,8 +15823,8 @@
 				)
 			)
 		)
-		(property "Value" "GND_P"
-			(at 293.37 187.96 0)
+		(property "Value" "10 кОм"
+			(at 154.94 255.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14102,8 +15835,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 293.37 184.15 0)
+		(property "Footprint" "manipulator:R_Axial_P10.16mm_V"
+			(at 154.94 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14116,7 +15849,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 293.37 184.15 0)
+			(at 154.94 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14129,7 +15862,136 @@
 			)
 		)
 		(property "Description" ""
-			(at 293.37 184.15 0)
+			(at 154.94 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "BaseID" "E-105"
+			(at 154.94 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 154.94 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Note" "Последовательный резистор цепи EN: ~1,8 мА через VD3 при 24 В"
+			(at 154.94 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfba0a70-f0b2-4dbc-b00f-87d182b601b7")
+		)
+		(pin "2"
+			(uuid "d7c5dc1c-e28e-46da-a87f-7dce3d5baeda")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:GND_P")
+		(at 157.48 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8befe817-24cb-5384-81ae-55304e32bb9a")
+		(property "Reference" "#PWR047"
+			(at 160.02 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 157.48 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14643,6 +16505,93 @@
 		)
 	)
 	(symbol
+		(lib_id "manipulator:GND_P")
+		(at 167.64 267.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "917a7b6d-3435-4095-b484-cffe3a6a634e")
+		(property "Reference" "#PWR061"
+			(at 170.18 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 167.386 272.796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47df0647-4fc7-4207-8a3c-93404db483e1")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "manipulator:SIG_3V3_R_out")
 		(at 76.2 86.36 0)
 		(unit 1)
@@ -14908,8 +16857,8 @@
 		)
 	)
 	(symbol
-		(lib_id "manipulator:+24V_M")
-		(at 278.13 45.72 0)
+		(lib_id "manipulator:SIG_EN_R_out")
+		(at 182.88 251.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14917,22 +16866,22 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a8a537af-df94-5c21-802f-3a5d9ef4bb6a")
-		(property "Reference" "#PWR044"
-			(at 280.67 41.91 0)
+		(uuid "9ea17aa6-13ec-4482-b250-827fec22845d")
+		(property "Reference" "#PWR063"
+			(at 185.42 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(face "GOST 2.304")
-					(size 3.5 3.5)
+					(size 2.5 2.5)
 					(italic yes)
 				)
 			)
 		)
-		(property "Value" "+24V_M"
-			(at 278.892 39.624 0)
+		(property "Value" "EN"
+			(at 187.706 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14944,7 +16893,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 278.13 45.72 0)
+			(at 182.88 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14957,7 +16906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 45.72 0)
+			(at 182.88 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14970,7 +16919,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 278.13 45.72 0)
+			(at 182.88 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14983,20 +16932,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "023cc640-523e-4d3a-8665-84025042562e")
+			(uuid "66937a94-997e-43da-8b53-5475b68a2885")
 		)
 		(instances
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
-					(reference "#PWR044")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "manipulator:Relay_SPST_NO")
-		(at 279.4 179.07 0)
+		(lib_id "manipulator:GND_P")
+		(at 149.86 236.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15004,22 +16953,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ac551fa3-d2c2-51ea-86cf-43a1919fcbcc")
-		(property "Reference" "K5"
-			(at 273.05 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "GOST 2.304")
-					(size 3.5 3.5)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HF49FD/005-1H11"
-			(at 273.05 193.04 0)
+		(uuid "a32e87ff-af47-4597-9ab6-7f3b7dc61c4d")
+		(property "Reference" "#PWR060"
+			(at 152.4 232.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15028,11 +16965,22 @@
 					(size 2.5 2.5)
 					(italic yes)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "manipulator:Relay_HF49FD_1A"
-			(at 279.4 179.07 0)
+		(property "Value" "GND_P"
+			(at 149.606 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15045,7 +16993,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 179.07 0)
+			(at 149.86 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15058,7 +17006,95 @@
 			)
 		)
 		(property "Description" ""
-			(at 279.4 179.07 0)
+			(at 149.86 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc2cb42e-4ca8-4a6e-a481-447345a552a8")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:Relay_SPST_NO")
+		(at 143.51 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac551fa3-d2c2-51ea-86cf-43a1919fcbcc")
+		(property "Reference" "K5"
+			(at 137.414 196.088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NRP-15-A-24D"
+			(at 135.128 201.422 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "manipulator:Relay_NRP-15_1C"
+			(at 143.51 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 143.51 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15071,7 +17107,7 @@
 			)
 		)
 		(property "BaseID" "E-037"
-			(at 279.4 179.07 0)
+			(at 143.51 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15084,7 +17120,7 @@
 			)
 		)
 		(property "Status" "Утверждено"
-			(at 279.4 179.07 0)
+			(at 143.51 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15096,8 +17132,8 @@
 				)
 			)
 		)
-		(property "Note" "Реле аварийного отключения питания двигателя: катушка 5 В, 24 мА; контакт 5 А, 30 В DC; нумерация выводов условная"
-			(at 279.4 179.07 0)
+		(property "Note" "Реле отключения питания модуля IBT-2 (+24V_M): катушка 24 В, 39 мА, от ключа U3; контакт 1A 30 А / 28 В DC; параллельно катушке VD1"
+			(at 143.51 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15214,6 +17250,136 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:D")
+		(at 139.7 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b07293b7-e6b7-4a46-acae-29380724e1c7")
+		(property "Reference" "VD1"
+			(at 137.16 227.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4007"
+			(at 135.89 231.648 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "manipulator:D_DO-41_P10.16mm"
+			(at 139.7 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "BaseID" "E-099"
+			(at 139.7 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 139.7 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Note" "Гасит выброс катушки K5 при размыкании ключа U3"
+			(at 139.7 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5093bd8c-34f4-4269-ab22-01d75af8c102")
+		)
+		(pin "2"
+			(uuid "43cd380c-7989-42c6-8882-865841c4dd7f")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "VD1")
 					(unit 1)
 				)
 			)
@@ -15521,6 +17687,233 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:SIG_EN_L_in")
+		(at 284.48 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba5ba191-4942-4500-8144-7968ae63aa1e")
+		(property "Reference" "#PWR058"
+			(at 287.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Value" "EN"
+			(at 278.384 46.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 284.48 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 284.48 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b611edd3-db61-4441-a283-14c403f3db8d")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:Tbl_X6_CH")
+		(at 292.1 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bcc2d3a8-8e50-4705-9cfc-99663261652f")
+		(property "Reference" "X6"
+			(at 292.1 63.246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "B5B-XH-A"
+			(at 294.64 64.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "manipulator:JST_XH_B5B-XH-A_L"
+			(at 292.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "BaseID" "E-098"
+			(at 292.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 292.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Назначение" "К модулю IBT-2 (E-030), шлейф 5 проводов: 1 GND_P, 2 +5P (VCC), 3 EN (R_EN и L_EN), 4 RPWM (IN1), 5 LPWM (IN2); на стороне модуля — колодка Dupont 2 × 4 по шелкографии IBT-2"
+			(at 292.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35ada51b-c1ef-407a-bfc5-4dd1c3cff729")
+		)
+		(pin "2"
+			(uuid "817385b8-1239-488d-a47f-e2a591052fab")
+		)
+		(pin "3"
+			(uuid "afd0fa74-d26a-4c94-a2d2-7ccb3b89579a")
+		)
+		(pin "4"
+			(uuid "9ff77694-0be9-4b30-85a9-23287538b263")
+		)
+		(pin "5"
+			(uuid "5f70c887-7a9f-4134-a8cf-2c4704177f42")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "X6")
 					(unit 1)
 				)
 			)
@@ -16493,6 +18886,136 @@
 		)
 	)
 	(symbol
+		(lib_id "manipulator:R")
+		(at 177.8 260.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de16dadf-564b-4ac3-b2c5-854f60eec307")
+		(property "Reference" "R9"
+			(at 181.61 258.572 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100 кОм"
+			(at 181.356 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "manipulator:R_Axial_P10.16mm_V"
+			(at 177.8 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "BaseID" "E-106"
+			(at 177.8 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 177.8 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Note" "Держит EN в «0», когда RELE выключено"
+			(at 177.8 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "106c1839-3191-4762-9753-9f49dfd3c617")
+		)
+		(pin "2"
+			(uuid "e97cdd97-3b17-48bd-8e48-65440d0f3353")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "manipulator:GND_L")
 		(at 193.04 102.87 0)
 		(unit 1)
@@ -16668,7 +19191,7 @@
 	)
 	(symbol
 		(lib_id "manipulator:SIG_RELE_L_in")
-		(at 205.74 158.75 0)
+		(at 69.85 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16678,7 +19201,7 @@
 		(dnp no)
 		(uuid "e3d3f3c8-0ef6-5df7-bff6-292386acd665")
 		(property "Reference" "#PWR030"
-			(at 208.28 154.94 0)
+			(at 72.39 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16692,7 +19215,7 @@
 			)
 		)
 		(property "Value" "RELE"
-			(at 202.565 158.75 0)
+			(at 66.675 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16705,7 +19228,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 158.75 0)
+			(at 69.85 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16718,7 +19241,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 158.75 0)
+			(at 69.85 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16731,7 +19254,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 158.75 0)
+			(at 69.85 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16756,8 +19279,8 @@
 		)
 	)
 	(symbol
-		(lib_id "manipulator:+5P")
-		(at 236.22 173.99 0)
+		(lib_id "manipulator:+24V")
+		(at 100.33 218.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16767,7 +19290,7 @@
 		(dnp no)
 		(uuid "eef292ce-8db8-5d6d-8d7e-af0df5ca8645")
 		(property "Reference" "#PWR038"
-			(at 238.76 170.18 0)
+			(at 102.87 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16779,8 +19302,8 @@
 				)
 			)
 		)
-		(property "Value" "+5P"
-			(at 236.22 170.434 0)
+		(property "Value" "+24V"
+			(at 100.33 214.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16792,7 +19315,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 173.99 0)
+			(at 100.33 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16805,7 +19328,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 173.99 0)
+			(at 100.33 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16818,7 +19341,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 173.99 0)
+			(at 100.33 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17263,6 +19786,136 @@
 			(project "CH"
 				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "manipulator:D_Zener")
+		(at 167.64 261.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff638f69-94a7-4820-9e7f-115d4c9eb8c1")
+		(property "Reference" "VD3"
+			(at 162.56 261.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 3.5 3.5)
+					(italic yes)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BZX55C5V1"
+			(at 163.068 266.192 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "manipulator:D_DO-35_P7.62mm"
+			(at 167.64 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "BaseID" "E-104"
+			(at 167.64 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 167.64 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Note" "Ограничивает EN на 5,1 В (вход INH BTS7960 до 5,3 В)"
+			(at 167.64 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "GOST 2.304")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2f71df1-17a6-4bab-980b-83945469d528")
+		)
+		(pin "2"
+			(uuid "50919824-9601-466b-8bc4-862277cd3ffb")
+		)
+		(instances
+			(project "CH"
+				(path "/5a1f7c42-9e38-4b61-8d07-3c52a9f1b6d4"
+					(reference "VD3")
 					(unit 1)
 				)
 			)

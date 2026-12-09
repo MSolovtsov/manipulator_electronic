@@ -210,32 +210,41 @@ class FP:
 FPS = {}
 
 
-def tb_dg301(vertical=False, rev=False):
-    """Degson DG301-5.0 2P: шаг 5,0, вывод ⌀1,0 → отверстие 1,3; корпус 10,0 × 7,6 (+0,6 выступ), ряд выводов
+def tb_dg301(vertical=False, rev=False, n=2):
+    """Degson DG301-5.0 nP (n = 2 или 4): шаг 5,0, вывод ⌀1,0 → отверстие 1,3; корпус n·5,0 × 7,6 (+0,6 выступ), ряд выводов
     в 4,5 мм от стороны ввода провода. vertical — выводы вдоль y, ввод провода в +x (правый край платы).
     rev — тот же клеммник с обратной нумерацией (вывод 1 справа, ввод провода по-прежнему к −y): клеммник
     симметричен, нумерация — наша; нужен там, где «+» уже разведён справа (X4, X5 платы MC, бывшие JST VH).
     3D — модель KiCad Phoenix MKDS-1,5-2 (шаг 5,0; DG301 и KF301 — её аналоги): у модели вывод «1» в начале, ряд
-    вдоль +x, ввод провода к +y платы, корпус 9,8 мм против 7,6 у DG301 — заходит за контур на 1,9 мм с тыльной стороны."""
-    name = "TB_DG301-5.0_2P" + ("_V" if vertical else "") + ("_R" if rev and not vertical else "")
-    f = FP(name, "Клеммник винтовой Degson DG301-5.0-02P-12, шаг 5,0 мм, 15 А (чертёж 200102539)", "terminal block degson")
-    pts = [(-2.5, 0.0, "1"), (2.5, 0.0, "2")] if not rev else [(2.5, 0.0, "1"), (-2.5, 0.0, "2")]
-    body = (-5.0, -4.5, 5.0, 3.1)
+    вдоль +x, ввод провода к +y платы, корпус 9,8 мм против 7,6 у DG301 — заходит за контур на 1,9 мм с тыльной стороны.
+    n = 4 (DG301-5.0-04P-12, ввод PS X1: по два контакта на полюс) — тот же шаг и профиль, длина 20,0; 3D — две модели
+    MKDS-1,5-2 рядом (модели на 4 контакта в lib/3dmodels нет)."""
+    assert n in (2, 4), n
+    name = f"TB_DG301-5.0_{n}P" + ("_V" if vertical else "") + ("_R" if rev and not vertical else "")
+    f = FP(name, f"Клеммник винтовой Degson DG301-5.0-{n:02d}P-12, шаг 5,0 мм, 15 А (чертёж 200102539)", "terminal block degson")
+    x0 = -(n - 1) * 2.5
+    pts = [(x0 + i * 5.0, 0.0, str(i + 1)) for i in range(n)]
+    if rev:
+        pts = [(-x, y, num) for x, y, num in pts]
+    body = (-n * 2.5, -4.5, n * 2.5, 3.1)
     if vertical:
         # поворот на -90°: (x, y) -> (-y, x): ввод (−y) → +x, вывод 1 сверху
-        pts = [(-y, x, n) for x, y, n in pts]
+        pts = [(-y, x, num) for x, y, num in pts]
         body = (-body[3], body[0], -body[1], body[2])
-    for x, y, n in pts:
-        f.tht(n, x, y, 1.3, 2.4)
+    for x, y, num in pts:
+        f.tht(num, x, y, 1.3, 2.4)
     f.outline(*body, cy_margin=0.25)        # клеммники стыкуются в ряд, шаг ряда 10,5 мм
+    model = "TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal.step"
     if vertical:
         f.text("F.SilkS", "+", body[0] - 1.2, pts[0][1], 1.0)
         f.ref_at = (0, body[1] - 1.5); f.val_at = (0, body[3] + 1.5)
-        f.set_model("TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal.step", 0.0, -2.5, -90)   # ввод к +x
+        for k in range(n // 2):             # модель — от второго вывода пары к первому, ввод к +x
+            (f.set_model if k == 0 else f.add_model)(model, 0.0, -(x0 + 5.0 + 10.0 * k), -90)
     else:
         f.text("F.SilkS", "+", pts[0][0], body[3] + 1.2, 1.0)
         f.ref_at = (body[2] + 3.0, 0); f.val_at = (0, body[3] + 1.5)
-        f.set_model("TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal.step", 2.5, 0.0, 180)    # ввод к −y
+        for k in range(n // 2):             # модель — от второго вывода пары к первому, ввод к −y
+            (f.set_model if k == 0 else f.add_model)(model, x0 + 5.0 + 10.0 * k, 0.0, 180)
     FPS[name] = f
 
 
@@ -607,6 +616,34 @@ def fuse_ptc_radial():
     f.tht("1", -2.54, 0, 1.0, 1.8); f.tht("2", 2.54, 0, 1.0, 1.8)
     f.outline(-4.45, -1.5, 4.45, 1.5)          # корпус MF-R110 8,9 × 3,0
     f.ref_at = (0, -3.0); f.val_at = (0, 3.0)
+    FPS[f.name] = f
+
+
+MFR600_C, MFR600_DRILL, MFR600_PAD = 10.2, 1.2, 2.4          # шаг C 10,2 ± 0,7; вывод ⌀0,81
+MFR600_A, MFR600_E, MFR600_B = 19.3, 3.0, 31.9                 # корпус: ширина A, толщина E, высота B (max)
+MFR600_WIRE_X, MFR600_WIRE_DRILL, MFR600_WIRE_PAD = 12.0, 1.5, 3.0   # проводные пятаки 18 AWG
+
+
+def fuse_ptc_mfr600():
+    """Предохранитель самовосстанавливающийся Bourns MF-R600 (E-103, Ihold 6 А) в цепи двигателя платы CH.
+    Размеры — datasheet Bourns «MF-R Series», Product Dimensions, строка MF-R600: A 19,3 max, B 31,9 max, C 10,2 ± 0,7,
+    D 7,6 min, E 3,0 max, вывод ⌀0,81. Отверстие 1,2 (вывод 0,81 и допуск шага ±0,7 — выводы формуются), площадка 2,4.
+    По обе стороны в линию с выводами — проводные пятаки под провод 18 AWG (0,82 мм²): отверстие 1,5, площадка 3,0,
+    те же номера 1 и 2 (одна цепь): к 1 — провод от клеммы IP− модуля ACS712, от 2 — провод к двигателю.
+    Пятак и вывод соединяются дорожкой на плате (≥ 2,4 мм, обе стороны). 3D-модели нет — требует уточнения.
+    Сверить по детали: шаг выводов (C 10,2 ± 0,7) и диаметр провода двигателя."""
+    f = FP("Fuse_PTC_Radial_MF-R600", "Предохранитель PTC Bourns MF-R600, шаг 10,2, корпус 19,3 × 3,0 × 31,9, проводные пятаки 18 AWG",
+           "fuse ptc polyfuse wire", height=MFR600_B)
+    c = MFR600_C / 2
+    f.tht("1", -c, 0, MFR600_DRILL, MFR600_PAD, "rect"); f.tht("2", c, 0, MFR600_DRILL, MFR600_PAD)
+    f.tht("1", -MFR600_WIRE_X, 0, MFR600_WIRE_DRILL, MFR600_WIRE_PAD); f.tht("2", MFR600_WIRE_X, 0, MFR600_WIRE_DRILL, MFR600_WIRE_PAD)
+    a, e = MFR600_A / 2, MFR600_E / 2
+    f.rect("F.Fab", -a, -e, a, e, 0.1)
+    f.rect("F.SilkS", -a - 0.2, -e - 0.2, a + 0.2, e + 0.2, 0.15)
+    hw = MFR600_WIRE_X + MFR600_WIRE_PAD / 2 + 0.5
+    f.rect("F.CrtYd", -hw, -MFR600_WIRE_PAD / 2 - 0.5, hw, MFR600_WIRE_PAD / 2 + 0.5, 0.05)
+    f.text("F.SilkS", "IP−", -MFR600_WIRE_X, 2.9, 1.0); f.text("F.SilkS", "M−", MFR600_WIRE_X, 2.9, 1.0)
+    f.ref_at = (0, -2.8); f.val_at = (0, 2.8)
     FPS[f.name] = f
 
 

@@ -87,6 +87,220 @@
 			(outputdirectory "")
 		)
 	)
+	(footprint "manipulator:JST_XH_B5B-XH-A_L"
+		(layer "F.Cu")
+		(uuid "00da589f-c004-44d0-a2b8-6d0f01c267dc")
+		(at 80.5 135.5)
+		(descr "Вилка JST B5B-XH-A, 5 конт., шаг 2,5 мм, 3 А (размеры KiCad — проверить по JST)")
+		(tags "connector jst xh")
+		(property "Reference" "X6"
+			(at 0 -8.95 0)
+			(layer "F.SilkS")
+			(uuid "51fb1f24-3869-49ab-8304-9ad04f1fd4ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "B5B-XH-A"
+			(at 0 8.95 0)
+			(layer "F.Fab")
+			(uuid "2e6891fa-9fe4-430b-9fc4-dcd64f4228cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcdc9076-a990-4b96-b3fe-4df13df9b104")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58a6eaab-8234-4d24-b5cd-b3a065205240")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "BaseID" "E-098"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96b20fd7-6bac-46a5-ab4d-b448339de17c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ec0176f-5392-4fce-871d-32e4c78eca6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Назначение" "К модулю IBT-2 (E-030), шлейф 5 проводов: 1 GND_P, 2 +5P (VCC), 3 EN (R_EN и L_EN), 4 RPWM (IN1), 5 LPWM (IN2); на стороне модуля — колодка Dupont 2 × 4 по шелкографии IBT-2"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ded14413-dfc5-492a-b0bc-ae029a2ccabf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/bcc2d3a8-8e50-4705-9cfc-99663261652f")
+		(sheetname "/")
+		(sheetfile "CH.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -2.55 -7.65)
+			(end 3.6 7.65)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "32236d63-45bf-4e2b-a08d-403b29a8858c")
+		)
+		(fp_rect
+			(start -2.85 -7.95)
+			(end 3.9 7.95)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "fbd5248e-ebf2-4038-b910-1b85e41f1828")
+		)
+		(fp_rect
+			(start -2.35 -7.45)
+			(end 3.4 7.45)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b45fe49e-1332-4943-8a42-7b040ab99e31")
+		)
+		(fp_text user "1"
+			(at 0 7.4 0)
+			(layer "F.SilkS")
+			(uuid "c15f3c9d-ebc5-4180-9d57-cbb670e26b21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 5)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND_P")
+			(pinfunction "GND_P_1")
+			(pintype "passive")
+			(uuid "72653c10-9013-4fdb-a0b8-738e6c3d6ef6")
+		)
+		(pad "2" thru_hole circle
+			(at 0 2.5)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+5P")
+			(pinfunction "+5P_2")
+			(pintype "passive")
+			(uuid "5e448205-b1f9-4149-99cf-9ed7b4c513ca")
+		)
+		(pad "3" thru_hole circle
+			(at 0 0)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "EN")
+			(pinfunction "EN_3")
+			(pintype "passive")
+			(uuid "510035e6-91df-483b-acc5-007e5ddee7b8")
+		)
+		(pad "4" thru_hole circle
+			(at 0 -2.5)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(U1-VO)")
+			(pinfunction "RPWM_4")
+			(pintype "passive")
+			(uuid "085450e3-9b23-4b3f-ab07-f7c456d4f95e")
+		)
+		(pad "5" thru_hole circle
+			(at 0 -5)
+			(size 1.8 1.8)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(U2-VO)")
+			(pinfunction "LPWM_5")
+			(pintype "passive")
+			(uuid "d6ed9187-da4d-4961-9905-3108dc4f5387")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/3dmodels/JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical.step"
+			(offset
+				(xyz 0 -5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
+	)
 	(footprint "manipulator:R_Axial_P10.16mm_V"
 		(layer "F.Cu")
 		(uuid "181ca0df-0a5b-4d89-94c1-ea7eb3f33458")
@@ -566,14 +780,14 @@
 			)
 		)
 	)
-	(footprint "manipulator:Relay_HF49FD_1A"
+	(footprint "manipulator:Relay_NRP-15_1C"
 		(layer "F.Cu")
 		(uuid "190b0f8f-e51e-4161-b829-d425cd044b68")
 		(at 130.88 83)
-		(descr "Реле HF49FD/005-1H11 (SPST-NO, 5 В, 5 А): по чертежу Hongfa, корпус 20 × 5 × 12,5; 1, 2 — катушка, 3, 4 — контакт")
-		(tags "relay hongfa hf49fd")
+		(descr "Реле NCR NRP-15-C (1C, SPDT 20 А/28 В DC), корпус 27,5 × 32 × 20; вид снизу datasheet зеркалирован")
+		(tags "relay ncr nrp15")
 		(property "Reference" "K5"
-			(at 0 -2.6 0)
+			(at 0 -17.8 0)
 			(layer "F.SilkS")
 			(uuid "aa273364-f8ec-4545-a408-f7ab28b13b05")
 			(effects
@@ -583,8 +797,8 @@
 				)
 			)
 		)
-		(property "Value" "HF49FD/005-1H11"
-			(at 0 5.6 0)
+		(property "Value" "NRP-15-A-24D"
+			(at 0 17.8 0)
 			(layer "F.Fab")
 			(uuid "713b5116-01d8-4bba-8650-cdd22e4364e0")
 			(effects
@@ -623,7 +837,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "575f77cd-2248-499f-bd57-f38537b65fe9")
+			(uuid "1fd30268-51e0-4c5a-a975-8d65565237af")
 			(effects
 				(font
 					(size 1 1)
@@ -636,7 +850,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1b87de74-0a0e-42e4-8bb2-bb8c4981823d")
+			(uuid "b10e5caa-eb1f-4e1b-9417-38f9af0ef700")
 			(effects
 				(font
 					(size 1 1)
@@ -644,12 +858,12 @@
 				)
 			)
 		)
-		(property "Note" "Реле аварийного отключения питания двигателя: катушка 5 В, 24 мА; контакт 5 А, 30 В DC; нумерация выводов условная"
+		(property "Note" "Реле отключения питания модуля IBT-2 (+24V_M): катушка 24 В, 39 мА, от ключа U3; контакт 1A 30 А / 28 В DC; параллельно катушке VD1"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4341123-e43d-4fb4-a828-95e23de59384")
+			(uuid "93e3c23f-7ac9-44f8-bb98-f7c464e8bf00")
 			(effects
 				(font
 					(size 1 1)
@@ -669,8 +883,8 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -10.2 -1.1)
-			(end 10.2 4.3)
+			(start -13.95 -16.2)
+			(end 13.95 16.2)
 			(stroke
 				(width 0.15)
 				(type default)
@@ -680,8 +894,8 @@
 			(uuid "d4b622f0-a21b-58cc-9d23-7d6d6f8ef548")
 		)
 		(fp_rect
-			(start -10.5 -1.4)
-			(end 10.5 4.6)
+			(start -14.25 -16.5)
+			(end 14.25 16.5)
 			(stroke
 				(width 0.05)
 				(type default)
@@ -691,8 +905,8 @@
 			(uuid "f0fba89f-3804-5159-a279-c1183b8d80c9")
 		)
 		(fp_rect
-			(start -10 -0.9)
-			(end 10 4.1)
+			(start -13.75 -16)
+			(end 13.75 16)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -701,8 +915,19 @@
 			(layer "F.Fab")
 			(uuid "94761d06-b596-588e-96a1-b72b3a329497")
 		)
-		(fp_text user "1"
-			(at -9.03 -2 0)
+		(fp_text user "COM"
+			(at -12 -0.8 0)
+			(layer "F.SilkS")
+			(uuid "3be82dee-e779-44da-a102-2f789bef430a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "A1"
+			(at -7.6 9.34 0)
 			(layer "F.SilkS")
 			(uuid "3803a68f-4ec2-52af-baba-9d51f4ad453e")
 			(effects
@@ -712,44 +937,104 @@
 				)
 			)
 		)
-		(pad "1" thru_hole rect
-			(at -9.03 0)
-			(size 1.8 1.8)
-			(drill 1)
+		(fp_text user "A2"
+			(at 8.2 9.34 0)
+			(layer "F.SilkS")
+			(uuid "dfbee09b-c9f5-42a6-bcff-b59af39c7abc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "NC"
+			(at 8.65 -16.9 0)
+			(layer "F.SilkS")
+			(uuid "ab8b4745-7f22-4423-bf4a-0af6b3dc2ff7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "NO"
+			(at 11.5 -5.9 0)
+			(layer "F.SilkS")
+			(uuid "7393b525-3d09-4cd1-a678-df36769e609f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at -4.85 9.34)
+			(size 2.3 2.3)
+			(drill 1.3)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K5-A1)")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "b8b21663-a099-590b-9f8a-f90bc92ab9dc")
 		)
 		(pad "2" thru_hole circle
-			(at -6.49 0)
-			(size 1.8 1.8)
-			(drill 1)
+			(at 5.35 9.34)
+			(size 2.3 2.3)
+			(drill 1.3)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "8fc564ee-7ccb-56a4-9257-8f82c3e9023e")
 		)
 		(pad "3" thru_hole circle
-			(at 3.67 0)
-			(size 2.2 2.2)
-			(drill 1.2)
+			(at -9.15 -3.36)
+			(size 3.5 3.5)
+			(drill 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+24V")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "4ba76c7f-d7c8-5c18-aae0-5c8fbd91c63a")
 		)
+		(pad "3" thru_hole circle
+			(at 0 11.88)
+			(size 3.5 3.5)
+			(drill 2.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+24V")
+			(pinfunction "COM_3")
+			(pintype "passive")
+			(uuid "1b7b3682-d44f-46bd-9fd0-be1599f8666d")
+		)
 		(pad "4" thru_hole circle
-			(at 8.75 0)
-			(size 2.2 2.2)
-			(drill 1.2)
+			(at 8.65 -5.9)
+			(size 3.5 3.5)
+			(drill 2.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+24V_M")
+			(pinfunction "NO_4")
+			(pintype "passive")
 			(uuid "11567bc1-ef18-5e47-a9f2-f07029396739")
 		)
+		(pad "5" thru_hole circle
+			(at 8.65 -13.5)
+			(size 3.5 3.5)
+			(drill 2.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "ae6bdce8-08ff-4e81-a2c0-6fb746c60f27")
+		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../lib/3dmodels/Relay_Hongfa_HF49FD_simplified.step"
+		(model "${KIPRJMOD}/../../lib/3dmodels/Relay_NCR_NRP-15_simplified.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -914,6 +1199,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "KH")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "d5d8bb25-4251-5878-a4a4-f477654e6de8")
 		)
 		(pad "2" thru_hole circle
@@ -923,6 +1210,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "4733c55a-dd28-52fe-ad98-76435e047af7")
 		)
 		(pad "3" thru_hole circle
@@ -932,6 +1221,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K4-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "e87c971e-0663-5ef2-be57-30bde5c0b732")
 		)
 		(pad "3" thru_hole circle
@@ -941,6 +1232,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K4-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "60c4d561-5be4-5a9a-8722-2272435a6720")
 		)
 		(pad "4" thru_hole circle
@@ -950,6 +1243,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "SCL_LR")
+			(pinfunction "NO_4")
+			(pintype "passive")
 			(uuid "a8b7ca10-1a36-53f2-ae7f-3ab1409ca209")
 		)
 		(pad "5" thru_hole circle
@@ -959,6 +1254,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K4-NC)")
+			(pinfunction "NC_5")
+			(pintype "passive")
 			(uuid "c67abd81-e6d6-529c-a785-1901fa7b0868")
 		)
 		(embedded_fonts no)
@@ -1498,6 +1795,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "KH")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "60c18823-69f1-5574-9cbe-d3d7b5bff5c9")
 		)
 		(pad "2" thru_hole circle
@@ -1507,6 +1806,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "38742023-6cec-5eb7-93be-a0d6b6899b70")
 		)
 		(pad "3" thru_hole circle
@@ -1516,6 +1817,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K2-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "a9776fb2-7851-52bf-9d58-f86780f6732c")
 		)
 		(pad "3" thru_hole circle
@@ -1525,6 +1828,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K2-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "c9565b15-68c0-59a9-90d8-a15e5545bc9a")
 		)
 		(pad "4" thru_hole circle
@@ -1534,6 +1839,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "IN2_LR")
+			(pinfunction "NO_4")
+			(pintype "passive")
 			(uuid "72989579-4846-5770-8ee6-4731c57be9a5")
 		)
 		(pad "5" thru_hole circle
@@ -1543,6 +1850,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K2-NC)")
+			(pinfunction "NC_5")
+			(pintype "passive")
 			(uuid "4a06ec79-5a37-5dbc-b8ab-00b7244881c2")
 		)
 		(embedded_fonts no)
@@ -1575,7 +1884,7 @@
 				)
 			)
 		)
-		(property "Value" "ACS712-20A"
+		(property "Value" "ACS712-30A"
 			(at 0 8 0)
 			(layer "F.Fab")
 			(uuid "ed5f5975-0fd2-4f3f-a814-a0fa10cbcdd7")
@@ -1636,7 +1945,7 @@
 				)
 			)
 		)
-		(property "Note" "Датчик тока в цепи двигателя, 100 мВ/А; сигнальная часть питается от острова (+5V_L, GND_L), измеряемая цепь — силовая; нумерация выводов условная"
+		(property "Note" "Датчик тока в цепи двигателя, 66 мВ/А (±30 А); сигнальная часть питается от острова (+5V_L, GND_L), измеряемая цепь — силовая: M− модуля IBT-2 → IP+, IP− → FU1 → двигатель"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1714,6 +2023,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V_L")
+			(pinfunction "VCC_1")
+			(pintype "power_in")
 			(uuid "45219d63-18b6-505e-ab4c-5e2f6e1f493b")
 		)
 		(pad "2" thru_hole circle
@@ -1723,6 +2034,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(DA2-OUT)")
+			(pinfunction "OUT_2")
+			(pintype "output")
 			(uuid "e42f53f4-cb90-59ab-890f-dc279d8dd029")
 		)
 		(pad "3" thru_hole circle
@@ -1732,12 +2045,574 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND_L")
+			(pinfunction "GND_3")
+			(pintype "power_in")
 			(uuid "e04b51e5-099c-542b-bebb-5f704ec6971f")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../lib/3dmodels/PinSocket_1x03_P2.54mm_Vertical.step"
 			(offset
 				(xyz -13 2.54 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "manipulator:D_DO-41_P10.16mm"
+		(layer "F.Cu")
+		(uuid "5e3fd455-0e67-4ef1-91e2-1849f94aef81")
+		(at 91.85 129.35)
+		(descr "Диод DO-41, шаг 10,16; вывод 1 — катод (полоса)")
+		(tags "diode do-41")
+		(property "Reference" "VD1"
+			(at 0 -2.8 0)
+			(layer "F.SilkS")
+			(uuid "7843a267-d066-4223-8cc6-db0093ceac30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1N4007"
+			(at 0 2.8 0)
+			(layer "F.Fab")
+			(uuid "dbe0c874-8599-4b24-afd9-1665aa546fcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7fd54d3-ec7f-4698-ba0f-62f95e1407b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbd27ae7-05f3-401b-8367-bb78d929e2b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "BaseID" "E-099"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da07d0c2-6fe8-4692-a9b5-ab69de541763")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecebdef2-27ed-4211-8297-69f6e83c0e2a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "Гасит выброс катушки K5 при размыкании ключа U3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d32c69f-eacc-4bc3-9630-8e1dbf5267f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/b07293b7-e6b7-4a46-acae-29380724e1c7")
+		(sheetname "/")
+		(sheetfile "CH.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.7 0)
+			(end -2.8 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "6a6c6343-7c22-4708-b59d-8e10f05951ba")
+		)
+		(fp_line
+			(start -2 -1.55)
+			(end -2 1.55)
+			(stroke
+				(width 0.3)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "06c3eccd-3c7f-4aba-9978-52c3c31f5a3d")
+		)
+		(fp_line
+			(start 2.8 0)
+			(end 3.7 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "c1c016bd-d771-47fd-bdeb-625b843524a6")
+		)
+		(fp_rect
+			(start -2.8 -1.55)
+			(end 2.8 1.55)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "3cdd26d5-0998-4f4f-9377-5c5973e17419")
+		)
+		(fp_rect
+			(start -6.4 -1.8)
+			(end 6.4 1.8)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "72ecc37b-1bf9-40f5-83b0-6d96c1de7083")
+		)
+		(fp_rect
+			(start -2.6 -1.35)
+			(end 2.6 1.35)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b16660ca-98dd-46f8-bb0a-8b3c48176b28")
+		)
+		(pad "1" thru_hole rect
+			(at -5.08 0)
+			(size 2.2 2.2)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(K5-A1)")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "e397ced2-5ca8-49ca-83c9-cf9f36a09112")
+		)
+		(pad "2" thru_hole circle
+			(at 5.08 0)
+			(size 2.2 2.2)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND_P")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "7bc33e17-5c19-4ffd-8f89-66681bd6f8a5")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/3dmodels/D_DO-41_SOD81_P10.16mm_Horizontal.step"
+			(offset
+				(xyz -5.08 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "manipulator:D_DO-35_P7.62mm"
+		(layer "F.Cu")
+		(uuid "6de868ad-170b-4e7b-aef7-376c2d725eaf")
+		(at 98.35 138.65)
+		(descr "Диод 1N4148 в корпусе DO-35, шаг 7,62 мм; вывод 1 — катод")
+		(tags "diode do-35 1n4148")
+		(property "Reference" "VD3"
+			(at 0 -2.6 0)
+			(layer "F.SilkS")
+			(uuid "db74d6c7-a5b7-47b0-854c-4a8f5fe8fd1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "BZX55C5V1"
+			(at 0 2.6 0)
+			(layer "F.Fab")
+			(uuid "b3dde360-bdc8-4bb3-800a-8eaaff38ca1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03235737-c624-4bd8-90f2-451943258495")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e295a423-d20a-427a-aa8a-51d6af9e9e84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "BaseID" "E-104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8f50247-091a-4e40-ad69-675f9855320c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "398b1fb0-f78e-4a28-8884-ab71afd29b95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "Ограничивает EN на 5,1 В (вход INH BTS7960 до 5,3 В)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5753b0e-c362-40e5-97be-1ffac910e461")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/ff638f69-94a7-4820-9e7f-115d4c9eb8c1")
+		(sheetname "/")
+		(sheetfile "CH.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.4 -1.2)
+			(end -1.4 1.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "83cd07bd-3895-49e3-b654-0e4fc72b6c4d")
+		)
+		(fp_rect
+			(start -2.2 -1.2)
+			(end 2.2 1.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "9d51d0d1-3c85-4d4a-bf51-e5d69c226266")
+		)
+		(fp_rect
+			(start -5 -1.8)
+			(end 5 1.8)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1f316106-8ac4-4582-950c-11651393a101")
+		)
+		(fp_rect
+			(start -2 -1)
+			(end 2 1)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "19715f52-0478-4663-9555-9592d998821a")
+		)
+		(pad "1" thru_hole rect
+			(at -3.81 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "EN")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "d42ab6b7-f5db-42e1-b449-5238b90ba228")
+		)
+		(pad "2" thru_hole circle
+			(at 3.81 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND_P")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "bf042002-8589-472b-8417-8b1d9c879f4a")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/3dmodels/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.81 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "manipulator:D_DO-35_P7.62mm"
+		(layer "F.Cu")
+		(uuid "6e9bb823-26c8-4b7c-88af-a54521d6a2b9")
+		(at 98.35 134)
+		(descr "Диод 1N4148 в корпусе DO-35, шаг 7,62 мм; вывод 1 — катод")
+		(tags "diode do-35 1n4148")
+		(property "Reference" "VD2"
+			(at 0 -2.6 0)
+			(layer "F.SilkS")
+			(uuid "013d6f96-8189-4014-9b23-9940b9a24337")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 0 2.6 0)
+			(layer "F.Fab")
+			(uuid "8e001ddc-3685-4741-a0e3-ab09f884e48a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea9868dc-dec5-4857-871a-614a5962a0c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f4bcbcc-b70c-44e2-9dae-cb64f54a3c75")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "BaseID" "E-107"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1da7c6e0-becd-43af-882a-28ed386998da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae96b077-b78c-42bf-922f-cb42af11122a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "Не пускает отрицательное напряжение узла катушки на вход EN (INH не ниже −0,3 В)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12568e88-0e4f-4ae5-a70a-e3a4e45c910d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/11d23e03-8d24-4fdc-842d-7290225d75af")
+		(sheetname "/")
+		(sheetfile "CH.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.4 -1.2)
+			(end -1.4 1.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d233cd01-58ed-4834-86e3-26dbd1f4e72c")
+		)
+		(fp_rect
+			(start -2.2 -1.2)
+			(end 2.2 1.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "5cbc0327-aa11-4d1c-9b2f-78c3940bee49")
+		)
+		(fp_rect
+			(start -5 -1.8)
+			(end 5 1.8)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "85b14470-6bea-458b-90d5-4fec36f1186e")
+		)
+		(fp_rect
+			(start -2 -1)
+			(end 2 1)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "370b66b0-bbfe-4ec2-9479-15bd131e27a1")
+		)
+		(pad "1" thru_hole rect
+			(at -3.81 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(VD2-K)")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "0400b419-41dd-4299-b91e-fb0306af8228")
+		)
+		(pad "2" thru_hole circle
+			(at 3.81 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(K5-A1)")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "85b71f18-6804-475e-89c6-f95957deae74")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/3dmodels/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz -3.81 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -1900,6 +2775,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "KH")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "c3fef583-55ff-5ded-bd24-ddf077d7ed19")
 		)
 		(pad "2" thru_hole circle
@@ -1909,6 +2786,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "9ce14b06-d518-5548-bfc6-abeda9875956")
 		)
 		(pad "3" thru_hole circle
@@ -1918,6 +2797,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K3-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "c6131437-f892-595d-aeaf-d838092ca4bb")
 		)
 		(pad "3" thru_hole circle
@@ -1927,6 +2808,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K3-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "8de47388-0851-5c25-a93b-569349d8d984")
 		)
 		(pad "4" thru_hole circle
@@ -1936,6 +2819,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "SDA_LR")
+			(pinfunction "NO_4")
+			(pintype "passive")
 			(uuid "d4d5ba28-432c-5211-84ca-a4afb5fcd2a9")
 		)
 		(pad "5" thru_hole circle
@@ -1945,6 +2830,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K3-NC)")
+			(pinfunction "NC_5")
+			(pintype "passive")
 			(uuid "91436160-ba26-5f93-907d-45af1fe1fa36")
 		)
 		(embedded_fonts no)
@@ -2403,7 +3290,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(DA1-IN2)")
+			(net "Net-(U2-VO)")
 			(pinfunction "VO_6")
 			(pintype "output")
 			(uuid "9ef96980-6ea5-4493-833a-be64f2ebc4ff")
@@ -2534,7 +3421,6 @@
 				)
 			)
 		)
-		(path "/6275bdf9-9d16-53d6-b42c-4cf3bc11fea0")
 		(sheetname "/")
 		(sheetfile "CH.kicad_sch")
 		(units
@@ -3019,6 +3905,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "KH")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "650183a9-6f8b-5502-84a7-c5d35cc8d85d")
 		)
 		(pad "2" thru_hole circle
@@ -3028,6 +3916,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "f705cdab-6612-57ca-8860-8c11644c91b1")
 		)
 		(pad "3" thru_hole circle
@@ -3037,6 +3927,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K1-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "e622b190-c339-5622-8863-33d199ddec85")
 		)
 		(pad "3" thru_hole circle
@@ -3046,6 +3938,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K1-COM)")
+			(pinfunction "COM_3")
+			(pintype "passive")
 			(uuid "abf8c7cb-dcd6-5a95-a797-17b20a3edd0e")
 		)
 		(pad "4" thru_hole circle
@@ -3055,6 +3949,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "IN1_LR")
+			(pinfunction "NO_4")
+			(pintype "passive")
 			(uuid "5427186e-0741-5ccd-a3c9-2b14fe6b7249")
 		)
 		(pad "5" thru_hole circle
@@ -3064,6 +3960,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(K1-NC)")
+			(pinfunction "NC_5")
+			(pintype "passive")
 			(uuid "8955bc79-f760-594f-80ed-8095a0534da5")
 		)
 		(embedded_fonts no)
@@ -3398,7 +4296,7 @@
 			(drill 0.9)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(DA1-IN1)")
+			(net "Net-(U1-VO)")
 			(pintype "passive")
 			(uuid "b9b9f201-4bae-4f5e-b5ab-a3ac79e39212")
 		)
@@ -3838,14 +4736,182 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "manipulator:JST_VH_B2P-VH"
+	(footprint "manipulator:R_Axial_P10.16mm_V"
+		(layer "F.Cu")
+		(uuid "b0bd10cd-9713-4a02-946e-fbf385641ee4")
+		(at 90.85 138.48)
+		(descr "Резистор 0,25 Вт, выводной, шаг 10,16")
+		(tags "resistor axial")
+		(property "Reference" "R9"
+			(at 2.6 0 0)
+			(layer "F.SilkS")
+			(uuid "1ed869d3-0978-4ae0-8f1f-6b154374bbf3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100 кОм"
+			(at -2.6 0 0)
+			(layer "F.Fab")
+			(uuid "7c994caf-2192-4f34-ac82-a2497fcbd235")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d389f10c-e9d2-4b20-9b92-5213e99e18dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfd04584-e073-4183-9d7c-2f7a8e8be243")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "BaseID" "E-106"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ee6b60f-a3e1-4988-a08f-b19f6382a6b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6c6bf2f-650d-4d8e-ad79-c28030f31461")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "Держит EN в «0», когда RELE выключено"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a09d719e-b0f5-4d69-8288-bdce012e2d46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/de16dadf-564b-4ac3-b2c5-854f60eec307")
+		(sheetname "/")
+		(sheetfile "CH.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.4 -3.4)
+			(end 1.4 3.4)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "13d4dc8b-a523-405a-8559-45fe493d76e7")
+		)
+		(fp_rect
+			(start -1.2 -6.28)
+			(end 1.2 6.28)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "457d8f1b-24d9-4415-9b1e-4e1f26f6ead7")
+		)
+		(fp_rect
+			(start -1.2 -3.2)
+			(end 1.2 3.2)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "dbc61171-99aa-4dbd-a019-d8229a176d17")
+		)
+		(pad "1" thru_hole circle
+			(at 0 5.08)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "EN")
+			(pintype "passive")
+			(uuid "9ebfdb87-3303-4099-9572-27e3ef150ebc")
+		)
+		(pad "2" thru_hole circle
+			(at 0 -5.08)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND_P")
+			(pintype "passive")
+			(uuid "88478c04-bdc7-4775-8392-88ee5499752e")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/3dmodels/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 -5.08 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
+	)
+	(footprint "manipulator:JST_VH_B2P-VH_V"
 		(layer "F.Cu")
 		(uuid "bdeb57ab-bf42-5cf7-a512-2c3c1511fb46")
 		(at 146.1 83)
 		(descr "Вилка JST B2P-VH, 2 конт., шаг 3,96 мм, 10 А; корпус 7.86 × 8,5 × 10,9 (JST eVH)")
 		(tags "connector jst vh")
 		(property "Reference" "X5"
-			(at 0 -6.5 0)
+			(at 0 -5.43 0)
 			(layer "F.SilkS")
 			(uuid "6e5002a3-8b9c-5ad4-a8b2-1e6b9092a9ed")
 			(effects
@@ -3856,7 +4922,7 @@
 			)
 		)
 		(property "Value" "B2P-VH"
-			(at 0 5 0)
+			(at 0 5.43 0)
 			(layer "F.Fab")
 			(uuid "915636be-5689-5f7e-b06b-122a6c155779")
 			(effects
@@ -3895,7 +4961,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "69a38f6e-b6f7-5ebc-a998-5e9b628bbf9e")
+			(uuid "a9051947-3f3f-40c4-a20e-1dc61a3cea0f")
 			(effects
 				(font
 					(size 1 1)
@@ -3908,7 +4974,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb74bb9c-8b7d-5ce8-bf4f-79b6da354eb2")
+			(uuid "b9c211f2-7078-455f-84bb-fff2998b7f65")
 			(effects
 				(font
 					(size 1 1)
@@ -3921,7 +4987,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8ed8640c-d086-5410-834b-70c942433c9a")
+			(uuid "ae2fbc75-fa32-425a-abc3-61b806b50868")
 			(effects
 				(font
 					(size 1 1)
@@ -3941,8 +5007,8 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -4.13 -5.2)
-			(end 4.13 3.7)
+			(start -3.7 -4.13)
+			(end 5.2 4.13)
 			(stroke
 				(width 0.15)
 				(type default)
@@ -3952,8 +5018,8 @@
 			(uuid "95b5e72a-067d-5d91-a07c-983ab4a76c9b")
 		)
 		(fp_rect
-			(start -4.43 -5.5)
-			(end 4.43 4)
+			(start -4 -4.43)
+			(end 5.5 4.43)
 			(stroke
 				(width 0.05)
 				(type default)
@@ -3963,8 +5029,8 @@
 			(uuid "7f5a1d9e-24ac-528e-9b4c-8d9d84cb501f")
 		)
 		(fp_rect
-			(start -3.93 -5)
-			(end 3.93 3.5)
+			(start -3.5 -3.93)
+			(end 5 3.93)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -3974,7 +5040,7 @@
 			(uuid "38286015-1a76-5a6b-b9a8-933aaa6dde9a")
 		)
 		(fp_text user "1"
-			(at -1.98 4.7 0)
+			(at -4.7 -1.98 0)
 			(layer "F.SilkS")
 			(uuid "451cacb2-c60e-5d00-b5d8-af1b152e3067")
 			(effects
@@ -3985,21 +5051,25 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at -1.98 0)
+			(at 0 -1.98)
 			(size 2.8 2.8)
 			(drill 1.7)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+24V_M")
+			(pinfunction "+24V_M_1")
+			(pintype "passive")
 			(uuid "e4917ffc-61c3-5a00-88a4-4b8e38b8df83")
 		)
 		(pad "2" thru_hole circle
-			(at 1.98 0)
+			(at 0 1.98)
 			(size 2.8 2.8)
 			(drill 1.7)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND_P")
+			(pinfunction "GND_P_2")
+			(pintype "passive")
 			(uuid "48cde537-4b29-500a-b4bc-5b959f1401f3")
 		)
 		(embedded_fonts no)
@@ -4011,7 +5081,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -4458,7 +5528,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(DA1-IN1)")
+			(net "Net-(U1-VO)")
 			(pinfunction "VO_6")
 			(pintype "output")
 			(uuid "07d94353-d09e-40c4-afeb-fadc116d880f")
@@ -4649,9 +5719,177 @@
 			(drill 0.9)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(DA1-IN2)")
+			(net "Net-(U2-VO)")
 			(pintype "passive")
 			(uuid "a4a5e050-8c68-4c42-b8b1-afc370a61cd9")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/3dmodels/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
+			(offset
+				(xyz 0 -5.08 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
+	)
+	(footprint "manipulator:R_Axial_P10.16mm_V"
+		(layer "F.Cu")
+		(uuid "e7493c73-e322-4a0d-86ac-2379c178e4eb")
+		(at 86.9 138.48)
+		(descr "Резистор 0,25 Вт, выводной, шаг 10,16")
+		(tags "resistor axial")
+		(property "Reference" "R8"
+			(at 2.6 0 0)
+			(layer "F.SilkS")
+			(uuid "36e35495-2305-4a2c-9b32-040ff969c6c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10 кОм"
+			(at -2.6 0 0)
+			(layer "F.Fab")
+			(uuid "8815f9bf-0690-41e7-bc81-0231b26c4419")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "427a6a50-71cd-4659-9133-8866f5eb31ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d04472c1-d9e6-4eda-9032-bf67df1a008b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "BaseID" "E-105"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2357cfd3-e579-4b3c-a5ac-5f59cecd4ec2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Утверждено"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2795ad86-70f7-4503-9c70-3a8a9c2a9ed5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Note" "Последовательный резистор цепи EN: ~1,8 мА через VD3 при 24 В"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d5955d1-ae2f-4101-9955-517388441e56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/85c08d09-eebd-40be-b82a-1eee7a369291")
+		(sheetname "/")
+		(sheetfile "CH.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -1.4 -3.4)
+			(end 1.4 3.4)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "1c850cb9-a751-4314-8bc1-5e5da6fc26fc")
+		)
+		(fp_rect
+			(start -1.2 -6.28)
+			(end 1.2 6.28)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ca0d593c-efbe-49a7-bbe6-8b7099c5fa8d")
+		)
+		(fp_rect
+			(start -1.2 -3.2)
+			(end 1.2 3.2)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "628a8c3a-fe59-4e6b-ab77-f8e6c923c422")
+		)
+		(pad "1" thru_hole circle
+			(at 0 5.08)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(VD2-K)")
+			(pintype "passive")
+			(uuid "c7c4c14d-0d0f-4345-a28f-628edf4aeafd")
+		)
+		(pad "2" thru_hole circle
+			(at 0 -5.08)
+			(size 1.8 1.8)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "EN")
+			(pintype "passive")
+			(uuid "59263e70-2514-4b7d-bc11-71dd0549833a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../lib/3dmodels/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"
@@ -4818,7 +6056,7 @@
 				)
 			)
 		)
-		(property "Note" "Оптореле сигнала RELE: коммутирует катушку K5 (24 мА) от +5P; нумерация выводов сверить по ТУ"
+		(property "Note" "Оптореле сигнала RELE: ключ подаёт +24V на катушку K5 (39 мА); от узла катушки берётся EN драйвера (VD2, R8, VD3, R9)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4922,7 +6160,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "+5P")
+			(net "+24V")
 			(pinfunction "OUT_4")
 			(pintype "passive")
 			(uuid "6ca692de-2583-42bc-82bb-e7c20e278995")
