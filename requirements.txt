@@ -1,0 +1,7 @@
+# Зависимости Python для electronics — по фактическим импортам скриптов.
+# Проверено 10.12.2026, Python 3.14, macOS: check_sch.py, check_pcb.py.
+openpyxl==3.1.5           # scripts/export_component_base.py
+matplotlib==3.11.2        # scripts/check_pcb.py (превью), scripts/preview_sch.py
+pycairo                   # scripts/gen_pe3.py, system/gen_system_scheme.py;
+                          # нужны системные cairo и pkg-config (brew install cairo pkgconf);
+                          # установка на машине проверки не выполнена — версия уточняется

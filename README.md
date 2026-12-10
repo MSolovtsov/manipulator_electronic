@@ -32,7 +32,13 @@ FGA, E-041 в базе) — 09.12.2026.
 | GR | Электроника схвата (по ТЗ на схват) | 1 | — |
 
 Обоснование разделения, состав и связи между платами —
-`docs/board-partition.md`.
+[`docs/board-partition.md`](docs/board-partition.md). Главные файлы, состояние
+документов и проверок каждой платы — в её README:
+[PS](boards/PS/README.md), [MC](boards/MC/README.md), [CH](boards/CH/README.md),
+[LR](boards/LR/README.md). Устройство системы и стыки с механикой и ПО —
+[`../documentation/architecture.md`](../documentation/architecture.md),
+[`../documentation/interfaces.md`](../documentation/interfaces.md); окружение
+и безопасные команды — [`../documentation/development.md`](../documentation/development.md).
 
 **Состояние выпущенных документов плат (на 09.12.2026).** Схемы Э3, перечни
 элементов, сборочные чертежи, рисунки слоёв и спецификации PS, MC, CH, LR —
